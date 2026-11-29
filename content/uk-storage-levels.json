@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T16:53:09.874Z",
+  "updated": "2026-11-29T19:53:09.671Z",
   "gasDay": "2026-11-29",
   "stockGWh": 7965,
   "sites": [
@@ -50,12 +50,6 @@
       "range": "medium",
       "gasDay": "2026-11-29",
       "gwh": 46
-    },
-    {
-      "site": "Rough",
-      "range": "long",
-      "gasDay": "2026-11-29",
-      "gwh": 0
     }
   ],
   "history": [

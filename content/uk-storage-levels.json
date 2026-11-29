@@ -1,68 +1,64 @@
 {
-  "updated": "2026-11-28T16:53:10.948Z",
-  "gasDay": "2026-11-28",
-  "stockGWh": 8033,
+  "updated": "2026-11-29T16:53:09.874Z",
+  "gasDay": "2026-11-29",
+  "stockGWh": 7965,
   "sites": [
     {
       "site": "Hornsea",
       "range": "medium",
-      "gasDay": "2026-11-28",
+      "gasDay": "2026-11-29",
       "gwh": 2243
     },
     {
       "site": "Stublach",
       "range": "medium",
-      "gasDay": "2026-11-28",
-      "gwh": 1778
+      "gasDay": "2026-11-29",
+      "gwh": 1874
     },
     {
       "site": "Aldbrough",
       "range": "medium",
-      "gasDay": "2026-11-28",
-      "gwh": 1384
+      "gasDay": "2026-11-29",
+      "gwh": 1421
     },
     {
       "site": "Holford",
       "range": "medium",
-      "gasDay": "2026-11-28",
-      "gwh": 1252
+      "gasDay": "2026-11-29",
+      "gwh": 1337
     },
     {
       "site": "Hatfield Moor",
       "range": "medium",
-      "gasDay": "2026-11-28",
+      "gasDay": "2026-11-29",
       "gwh": 565
     },
     {
       "site": "Humbly Grove",
       "range": "medium",
-      "gasDay": "2026-11-28",
-      "gwh": 326
-    },
-    {
-      "site": "Hill Top",
-      "range": "medium",
-      "gasDay": "2026-11-28",
-      "gwh": 317
+      "gasDay": "2026-11-29",
+      "gwh": 311
     },
     {
       "site": "Holehouse Farm",
       "range": "medium",
-      "gasDay": "2026-11-28",
+      "gasDay": "2026-11-29",
       "gwh": 167
+    },
+    {
+      "site": "Hill Top",
+      "range": "medium",
+      "gasDay": "2026-11-29",
+      "gwh": 46
     },
     {
       "site": "Rough",
       "range": "long",
-      "gasDay": "2026-11-28",
+      "gasDay": "2026-11-29",
       "gwh": 0
     }
   ],
   "history": [
-    {
-      "d": "2025-10-24",
-      "gwh": 14825
-    },
     {
       "d": "2025-10-25",
       "gwh": 15093
@@ -1662,6 +1658,10 @@
     {
       "d": "2026-11-28",
       "gwh": 8033
+    },
+    {
+      "d": "2026-11-29",
+      "gwh": 7965
     }
   ],
   "source": "National Gas Transmission (storage stock levels, published on behalf of storage operators)",

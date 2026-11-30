@@ -1,6 +1,175 @@
 {
   "weeks": [
     {
+      "week_commencing": "2026-11-30",
+      "issued": "2026-11-30",
+      "headline": "Wind output starts the week high. The Elexon forecast has national wind at about 20 GW on Monday and 18 GW on Tuesday, with heavy rain and southerly gales across the western half of Britain. From Wednesday the Atlantic pattern gives way to high pressure, and the forecast for Wednesday falls to around 10 GW by the evening. The Met Office expects high pressure to dominate from Friday 4 December, which points to a cold, still spell with frost and fog.",
+      "summary": "A windy, exceptionally mild start gives way to a calm, cold finish, and the second half of the week is the one for buyers to watch.",
+      "review": "",
+      "days": [
+        {
+          "day": "Mon 30",
+          "offshore": "Strong",
+          "offshore_note": "Elexon c.19.9 GW average, peak 21.4 GW",
+          "onshore": "Strong",
+          "onshore_note": "",
+          "solar": "Low",
+          "solar_note": "",
+          "temperature": "Exceptionally mild",
+          "outlook": "Wet and windy; gale 8 in northern and Irish Sea areas"
+        },
+        {
+          "day": "Tue 1",
+          "offshore": "Strong",
+          "offshore_note": "Elexon c.18.0 GW average, peak 20.9 GW",
+          "onshore": "Strong",
+          "onshore_note": "",
+          "solar": "Low",
+          "solar_note": "",
+          "temperature": "Mild",
+          "outlook": "Mild, wet and breezy; heavy rain in the West Highlands"
+        },
+        {
+          "day": "Wed 2",
+          "offshore": "Moderate",
+          "offshore_note": "Easing; Elexon 13.1 GW at 00:00, 9.8 GW by 21:00 UTC",
+          "onshore": "Moderate",
+          "onshore_note": "Easing",
+          "solar": "Low",
+          "solar_note": "",
+          "temperature": "Cooling",
+          "outlook": "Rain clears southeast, then showers and sunshine"
+        },
+        {
+          "day": "Thu 3",
+          "offshore": "Low",
+          "offshore_note": "High pressure building",
+          "onshore": "Low",
+          "onshore_note": "",
+          "solar": "Moderate",
+          "solar_note": "Plenty of sun, but short days",
+          "temperature": "Chillier",
+          "outlook": "Dry, sunny and calm"
+        },
+        {
+          "day": "Fri 4",
+          "offshore": "Low",
+          "offshore_note": "",
+          "onshore": "Low",
+          "onshore_note": "",
+          "solar": "Low",
+          "solar_note": "Fog or low cloud risk",
+          "temperature": "Cold, overnight frost",
+          "outlook": "Still and cold; lower confidence"
+        },
+        {
+          "day": "Sat 5",
+          "offshore": "Low",
+          "offshore_note": "",
+          "onshore": "Low",
+          "onshore_note": "",
+          "solar": "Low",
+          "solar_note": "",
+          "temperature": "Cold, overnight frost",
+          "outlook": "Mostly dry; fronts may touch the north and northwest"
+        },
+        {
+          "day": "Sun 6",
+          "offshore": "Low",
+          "offshore_note": "",
+          "onshore": "Low",
+          "onshore_note": "",
+          "solar": "Low",
+          "solar_note": "",
+          "temperature": "Cold, overnight frost",
+          "outlook": "Mostly dry; lower confidence"
+        }
+      ],
+      "table_note": "Elexon figures cover Monday to Wednesday only. From Thursday the ratings rest on the Met Office pressure pattern, and confidence falls beyond day 4 to 5. Local Met Office pages for the individual generating areas were out of date this morning and have not been used.",
+      "buyers": [
+        {
+          "label": "High-wind periods",
+          "text": "Monday and Tuesday are likely to bring softer day-ahead prices, particularly overnight and in the Scottish-heavy hours, with a risk of curtailment and constraint costs. Very low or negative prices are possible but not certain."
+        },
+        {
+          "label": "Low-wind risk",
+          "text": "The Met Office has high pressure dominating from Friday 4 December to around 13 December. A multi-day low-wind spell would leave gas to fill the gap, which tends to firm day-ahead prices and evening peaks."
+        },
+        {
+          "label": "Demand",
+          "text": "Exceptionally mild weather early in the week holds demand down. Frost and colder nights later in the week are likely to lift heating demand just as wind output falls, which is the combination that tends to tighten the evening peak."
+        },
+        {
+          "label": "For buyers",
+          "text": "The swing from windy to still is a reminder that spot prices can move quickly within a week. Buyers on flexible contracts should expect more variable costs from Thursday, and fixed-price buyers are unaffected in the short term."
+        }
+      ],
+      "areas": [
+        {
+          "title": "Offshore wind (North Sea and Irish Sea)",
+          "text": "The Met Office shipping forecast, issued on Sunday, had southerly or southwesterly winds of force 6 to 7 for Cromarty and Forth, with gale 8 expected later. That covers the Moray Firth and Firth of Forth zones (Beatrice, Moray East, Seagreen, Neart na Gaoithe). Tyne, Dogger and Humber were forecast at force 4 to 6, occasionally 7, which is a moderate to strong feed for Hornsea and Dogger Bank. The Irish Sea (Walney, West of Duddon Sands) was southwesterly 5 to 7 with gale 8 at times."
+        },
+        {
+          "title": "Scotland onshore wind and hydro",
+          "text": "Yellow rain warnings cover most of Scotland from early Monday into Tuesday, with 40 to 60 mm widely and over 100 mm possible in the West Highlands and Dumfries and Galloway. That is good news for hydro inflows. Strong southerly winds and high Scottish output raise the chance of transmission constraints and curtailment on Monday and Tuesday."
+        },
+        {
+          "title": "Wales and northern England",
+          "text": "Mid Wales onshore wind should be productive early in the week. Yellow rain warnings cover south Wales and south-west England until Wednesday morning, with 30 to 60 mm widely and up to 150 mm possible in the South Wales Valleys. As the front clears on Wednesday, winds ease and the quieter pattern sets in."
+        },
+        {
+          "title": "Solar (south and east England)",
+          "text": "Solar is modest all week, as expected in early December. Monday to Wednesday are cloudy and wet. Thursday is dry and sunny, so East Anglia solar should be at its best then. Fog or low cloud later in the week may limit output."
+        }
+      ],
+      "watch": [
+        {
+          "when": "30 Nov-1 Dec",
+          "text": "Peak wind output near 21 GW, Scottish constraints, and any gale-related cut-outs."
+        },
+        {
+          "when": "Wed 2 Dec",
+          "text": "How quickly Elexon wind forecasts fall towards 10 GW as the front clears."
+        },
+        {
+          "when": "3-4 Dec",
+          "text": "The first cold, still days, and the evening-peak price reaction."
+        },
+        {
+          "when": "Mid-December",
+          "text": "The Met Office long-range pages disagree on whether the settled spell lasts to 13 December or turns changeable from 14 December, with a colder northerly regime also possible. Treat anything beyond the first weekend with caution."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Met Office UK forecast and 10-day outlook",
+          "url": "https://weather.metoffice.gov.uk/forecast/uk"
+        },
+        {
+          "label": "Met Office long range forecast",
+          "url": "https://weather.metoffice.gov.uk/long-range-forecast"
+        },
+        {
+          "label": "Met Office shipping forecast (issued 11:30 UTC on 29 November)",
+          "url": "https://weather.metoffice.gov.uk/specialist-forecasts/coast-and-sea/shipping-forecast"
+        },
+        {
+          "label": "Met Office UK weather warnings",
+          "url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings"
+        },
+        {
+          "label": "Elexon national wind generation forecast (WINDFOR)",
+          "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/WINDFOR?format=json"
+        },
+        {
+          "label": "Elexon daily peak wind forecast",
+          "url": "https://data.elexon.co.uk/bmrs/api/v1/forecast/generation/wind/peak?format=json"
+        }
+      ],
+      "caveats": "The Met Office location pages for Wick, Wick Airport, Dunbar, Bridlington, Lowestoft, Barrow-in-Furness, Llandrindod Wells and Cambridge returned out-of-date forecasts and were discarded. The warnings page carried a notice that its content may be out of date, and the shipping forecast was a day old. No market commentary was used.",
+      "substack_url": ""
+    },
+    {
       "week_commencing": "2026-11-23",
       "issued": "2026-11-23",
       "headline": "Wind output builds sharply from tonight and peaks on Tuesday, when Elexon's national forecast reaches about 19.9 GW around midday, before easing to roughly 13 GW by Wednesday evening. From Thursday the picture is patchier, with breezy conditions in the north and light winds in the south and east, and the weekend looks light and overcast. Confidence falls beyond about Thursday.",

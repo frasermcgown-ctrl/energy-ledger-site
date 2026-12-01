@@ -1,68 +1,64 @@
 {
-  "updated": "2026-11-30T16:53:09.579Z",
-  "gasDay": "2026-11-30",
-  "stockGWh": 8602,
+  "updated": "2026-12-01T16:53:10.661Z",
+  "gasDay": "2026-12-01",
+  "stockGWh": 9187,
   "sites": [
-    {
-      "site": "Hornsea",
-      "range": "medium",
-      "gasDay": "2026-11-30",
-      "gwh": 2254
-    },
     {
       "site": "Stublach",
       "range": "medium",
-      "gasDay": "2026-11-30",
-      "gwh": 2047
+      "gasDay": "2026-12-01",
+      "gwh": 2494
+    },
+    {
+      "site": "Hornsea",
+      "range": "medium",
+      "gasDay": "2026-12-01",
+      "gwh": 2264
     },
     {
       "site": "Aldbrough",
       "range": "medium",
-      "gasDay": "2026-11-30",
-      "gwh": 1545
+      "gasDay": "2026-12-01",
+      "gwh": 1589
     },
     {
       "site": "Holford",
       "range": "medium",
-      "gasDay": "2026-11-30",
-      "gwh": 1337
+      "gasDay": "2026-12-01",
+      "gwh": 1333
     },
     {
       "site": "Hatfield Moor",
       "range": "medium",
-      "gasDay": "2026-11-30",
+      "gasDay": "2026-12-01",
       "gwh": 565
     },
     {
       "site": "Hill Top",
       "range": "medium",
-      "gasDay": "2026-11-30",
-      "gwh": 389
+      "gasDay": "2026-12-01",
+      "gwh": 491
     },
     {
       "site": "Humbly Grove",
       "range": "medium",
-      "gasDay": "2026-11-30",
-      "gwh": 297
+      "gasDay": "2026-12-01",
+      "gwh": 283
     },
     {
       "site": "Holehouse Farm",
       "range": "medium",
-      "gasDay": "2026-11-30",
+      "gasDay": "2026-12-01",
       "gwh": 167
     },
     {
       "site": "Rough",
       "range": "long",
-      "gasDay": "2026-11-30",
+      "gasDay": "2026-12-01",
       "gwh": 0
     }
   ],
   "history": [
-    {
-      "d": "2025-10-26",
-      "gwh": 15086
-    },
     {
       "d": "2025-10-27",
       "gwh": 14922
@@ -1662,6 +1658,10 @@
     {
       "d": "2026-11-30",
       "gwh": 8602
+    },
+    {
+      "d": "2026-12-01",
+      "gwh": 9187
     }
   ],
   "source": "National Gas Transmission (storage stock levels, published on behalf of storage operators)",

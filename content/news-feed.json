@@ -1,6 +1,78 @@
 {
-  "updated": "2026-12-03T06:35:18.214Z",
+  "updated": "2026-12-03T12:35:19.519Z",
   "items": [
+    {
+      "title": "Scotland approves 3.6-GW Ossian floating offshore wind array",
+      "link": "https://renewablesnow.com/news/scotland-approves-3-6-gw-ossian-floating-offshore-wind-array-1306091?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-source/",
+      "summary": "",
+      "source": "Renewables Now",
+      "topic": "renewables",
+      "published": "2026-12-03T12:17:59.000Z"
+    },
+    {
+      "title": "EU to broaden carbon border levy to hundreds more industrial products",
+      "link": "https://www.energylivenews.com/2026/12/03/eu-to-broaden-carbon-border-levy-to-hundreds-more-industrial-products/",
+      "summary": "The expansion is expected to increase the annual value of covered imports from £94bn to £225bn \nThe post EU to broaden carbon border levy to hundreds more industrial products appeared first on Energy Live News.\n",
+      "source": "Energy Live News",
+      "topic": "policy",
+      "published": "2026-12-03T12:00:00.000Z"
+    },
+    {
+      "title": "Next generation nuclear project endorsed",
+      "link": "https://www.gov.uk/government/news/next-generation-nuclear-project-endorsed",
+      "summary": "Plans developed by X-energy and Centrica for 12 advanced modular reactors in Hartlepool could power 1.5 million homes",
+      "source": "Dept for Energy Security & Net Zero",
+      "topic": "renewables",
+      "published": "2026-12-03T10:21:24+00:00"
+    },
+    {
+      "title": "Carbon capture fuel takes up 80% of operating costs",
+      "link": "https://www.energylivenews.com/2026/12/03/carbon-capture-fuel-takes-up-80-of-operating-costs/",
+      "summary": "Fuel burned to run onboard carbon capture systems can account for more than 80% of operating costs, a new report finds\nThe post Carbon capture fuel takes up 80% of operating costs appeared first on Energy Live News.\n",
+      "source": "Energy Live News",
+      "topic": "carbon",
+      "published": "2026-12-03T10:00:00.000Z"
+    },
+    {
+      "title": "Large Load Controllers: Tier 1 Cyber Assessment Framework and associated guidance",
+      "link": "https://www.gov.uk/government/consultations/large-load-controllers-tier-1-cyber-assessment-framework-and-associated-guidance",
+      "summary": "We're seeking views on a proposed Cyber Assessment Framework (CAF) profile for large electricity load controllers.",
+      "source": "Dept for Energy Security & Net Zero",
+      "topic": "power",
+      "published": "2026-12-03T09:00:03+00:00"
+    },
+    {
+      "title": "UK Advanced Nuclear Pipeline: projects",
+      "link": "https://www.gov.uk/government/publications/uk-advanced-nuclear-pipeline-projects",
+      "summary": "Projects that have entered the UK Advanced Nuclear Pipeline.",
+      "source": "Dept for Energy Security & Net Zero",
+      "topic": "gas",
+      "published": "2026-12-03T09:00:03+00:00"
+    },
+    {
+      "title": "Mandatory community benefit funds for generation: Working paper and government response",
+      "link": "https://www.gov.uk/government/publications/community-benefits-and-shared-ownership-for-low-carbon-energy-infrastructure",
+      "summary": "Our approach to mandatory community benefits for low carbon energy infrastructure, including the working paper and government response.",
+      "source": "Dept for Energy Security & Net Zero",
+      "topic": "power",
+      "published": "2026-12-03T09:00:03+00:00"
+    },
+    {
+      "title": "New battery and grid stability deals set to save consumers £9 billion",
+      "link": "https://www.energylivenews.com/2026/12/03/new-battery-and-grid-stability-deals-set-to-save-consumers-9-billion/",
+      "summary": "A new programme will generate the same level of clean shock absorber as 13 gas power stations\nThe post New battery and grid stability deals set to save consumers £9 billion appeared first on Energy Live News.\n",
+      "source": "Energy Live News",
+      "topic": "gas",
+      "published": "2026-12-03T09:00:00.000Z"
+    },
+    {
+      "title": "EU’s bill for Russian LNG to reach more than £8 billion for 2026",
+      "link": "https://www.energylivenews.com/2026/12/03/eus-bill-for-russian-lng-to-reach-more-than-8-billion-for-2026/",
+      "summary": "With 30 days until the import ban EU ports are set to receive three quarters of Yamal’s November deliveries \nThe post EU’s bill for Russian LNG to reach more than £8 billion for 2026 appeared first on Energy Live News.\n",
+      "source": "Energy Live News",
+      "topic": "lng",
+      "published": "2026-12-03T08:00:00.000Z"
+    },
     {
       "title": "ScottishPower submits £10.4 billion network upgrade plan",
       "link": "https://www.energylivenews.com/2026/12/02/scottishpower-submits-10-4-billion-network-upgrade-plan/",
@@ -16,22 +88,6 @@
       "source": "Energy Live News",
       "topic": "policy",
       "published": "2026-12-02T15:08:22.000Z"
-    },
-    {
-      "title": "National Grid’s £40bn upgrade is going British – or at least 70% of it",
-      "link": "https://www.energylivenews.com/2026/12/02/national-grids-40bn-upgrade-is-going-british-or-at-least-70-of-it/",
-      "summary": "National Grid wants £70 of every £100 spent with suppliers on future UK work to be delivered in the UK\nThe post National Grid’s £40bn upgrade is going British – or at least 70% of it appeared first on Energy Live News.\n",
-      "source": "Energy Live News",
-      "topic": "power",
-      "published": "2026-12-02T15:00:00.000Z"
-    },
-    {
-      "title": "Clean energy industry pledges work for tens of thousands of NEETs",
-      "link": "https://www.energylivenews.com/2026/12/02/clean-energy-industry-pledges-work-for-tens-of-thousands-of-neets/",
-      "summary": "Jobs in wind, nuclear and electricity networks advertise average salaries of £50,000 \nThe post Clean energy industry pledges work for tens of thousands of NEETs appeared first on Energy Live News.\n",
-      "source": "Energy Live News",
-      "topic": "renewables",
-      "published": "2026-12-02T12:00:00.000Z"
     },
     {
       "title": "Energy supplier pays £1.2 million for charging unfair prices to new business customers",
@@ -64,22 +120,6 @@
       "source": "Dept for Energy Security & Net Zero",
       "topic": "gas",
       "published": "2026-12-02T11:07:23+00:00"
-    },
-    {
-      "title": "Shell secures renewable power deal with UK offshore wind farms",
-      "link": "https://www.energylivenews.com/2026/12/02/shell-secures-renewable-power-deal-with-uk-offshore-wind-farms/",
-      "summary": "The 15 year agreement has been made to procure electricity from Norfolk Vanguard East and West\nThe post Shell secures renewable power deal with UK offshore wind farms appeared first on Energy Live News.\n",
-      "source": "Energy Live News",
-      "topic": "renewables",
-      "published": "2026-12-02T11:00:00.000Z"
-    },
-    {
-      "title": "NESO and Poland’s PSE sign energy security agreement",
-      "link": "https://www.energylivenews.com/2026/12/02/neso-and-polands-pse-sign-energy-security-agreement/",
-      "summary": "UK and Polish grid operators will swap knowledge on forecasting, disruption and cleaner power\nThe post NESO and Poland’s PSE sign energy security agreement appeared first on Energy Live News.\n",
-      "source": "Energy Live News",
-      "topic": "power",
-      "published": "2026-12-02T10:00:00.000Z"
     },
     {
       "title": "2nd Offshore Carbon Dioxide Storage Licensing Round Appropriate Assessment",
@@ -280,46 +320,6 @@
       "source": "NESO",
       "topic": "power",
       "published": "2026-04-30T12:00:00.000Z"
-    },
-    {
-      "title": "NESO publishes Summer Outlook",
-      "link": "https://www.neso.energy/news/neso-publishes-summer-outlook",
-      "summary": "NESO has published its annual Summer Outlook today, setting out how Great Britain’s electricity system is expected to operate over the warmer months this year.",
-      "source": "NESO",
-      "topic": "power",
-      "published": "2026-04-14T12:00:00.000Z"
-    },
-    {
-      "title": "Strategic Energy Planning changes: a first for Great Britain",
-      "link": "https://www.neso.energy/news/strategic-energy-planning-changes-first-great-britain",
-      "summary": "Great Britain’s energy system is going through its biggest transformation in a century. The UK Government wants clean power for GB by 2030, and net zero carbon emissions by 2050.",
-      "source": "NESO",
-      "topic": "carbon",
-      "published": "2026-02-13T12:00:00.000Z"
-    },
-    {
-      "title": "Britain's Energy Explained: 2025 Review",
-      "link": "https://www.neso.energy/news/britains-energy-explained-2025-review",
-      "summary": "In 2025, Great Britain achieved some major milestones on our journey to ensuring a secure, affordable and clean energy system. Take a look back at where our electricity came from in 2025 and some of the notable events th",
-      "source": "NESO",
-      "topic": "power",
-      "published": "2026-01-14T12:00:00.000Z"
-    },
-    {
-      "title": "NESO’s 2026 priorities: a more secure, affordable, sustainable energy future",
-      "link": "https://www.neso.energy/news/nesos-2026-priorities-more-secure-affordable-sustainable-energy-future",
-      "summary": "2026 will bring new challenges – but our focus at NESO is unchanged. Building an energy system in Great Britain (GB) that works for people, society and our economy.",
-      "source": "NESO",
-      "topic": "policy",
-      "published": "2026-01-05T12:00:00.000Z"
-    },
-    {
-      "title": "Forget a white Christmas – 2025 could be the greenest ever",
-      "link": "https://www.neso.energy/news/forget-white-christmas-2025-could-be-greenest-ever",
-      "summary": "While many of us will be hoping for snow across Great Britain on Christmas Day to complete the pe",
-      "source": "NESO",
-      "topic": "policy",
-      "published": "2025-12-20T12:00:00.000Z"
     }
   ]
 }

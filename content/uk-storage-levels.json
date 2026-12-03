@@ -1,68 +1,64 @@
 {
-  "updated": "2026-12-02T16:53:10.234Z",
-  "gasDay": "2026-12-02",
-  "stockGWh": 9816,
+  "updated": "2026-12-03T16:53:09.841Z",
+  "gasDay": "2026-12-03",
+  "stockGWh": 9902,
   "sites": [
     {
       "site": "Stublach",
       "range": "medium",
-      "gasDay": "2026-12-02",
-      "gwh": 2695
+      "gasDay": "2026-12-03",
+      "gwh": 2772
     },
     {
       "site": "Hornsea",
       "range": "medium",
-      "gasDay": "2026-12-02",
-      "gwh": 2278
+      "gasDay": "2026-12-03",
+      "gwh": 2291
     },
     {
       "site": "Aldbrough",
       "range": "medium",
-      "gasDay": "2026-12-02",
-      "gwh": 1708
+      "gasDay": "2026-12-03",
+      "gwh": 1716
     },
     {
       "site": "Holford",
       "range": "medium",
-      "gasDay": "2026-12-02",
+      "gasDay": "2026-12-03",
       "gwh": 1560
     },
     {
       "site": "Hill Top",
       "range": "medium",
-      "gasDay": "2026-12-02",
-      "gwh": 567
+      "gasDay": "2026-12-03",
+      "gwh": 575
     },
     {
       "site": "Hatfield Moor",
       "range": "medium",
-      "gasDay": "2026-12-02",
-      "gwh": 558
+      "gasDay": "2026-12-03",
+      "gwh": 552
     },
     {
       "site": "Humbly Grove",
       "range": "medium",
-      "gasDay": "2026-12-02",
-      "gwh": 283
+      "gasDay": "2026-12-03",
+      "gwh": 269
     },
     {
       "site": "Holehouse Farm",
       "range": "medium",
-      "gasDay": "2026-12-02",
+      "gasDay": "2026-12-03",
       "gwh": 167
     },
     {
       "site": "Rough",
       "range": "long",
-      "gasDay": "2026-12-02",
+      "gasDay": "2026-12-03",
       "gwh": 0
     }
   ],
   "history": [
-    {
-      "d": "2025-10-28",
-      "gwh": 14951
-    },
     {
       "d": "2025-10-29",
       "gwh": 15182
@@ -1662,6 +1658,10 @@
     {
       "d": "2026-12-02",
       "gwh": 9816
+    },
+    {
+      "d": "2026-12-03",
+      "gwh": 9902
     }
   ],
   "source": "National Gas Transmission (storage stock levels, published on behalf of storage operators)",

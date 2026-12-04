@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-04T00:01:08.191Z",
+  "updated": "2026-12-04T12:01:07.491Z",
   "gas": {
     "label": "NBP system average price (SAP)",
-    "pencePerTherm": 212.01,
-    "pencePerKwh": 7.234,
-    "gasDay": "2026-12-02",
+    "pencePerTherm": 207.9,
+    "pencePerKwh": 7.0937,
+    "gasDay": "2026-12-03",
     "source": "National Gas Transmission",
     "sourceItem": "PUBOB603 SAP, Actual Day"
   },

@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-03T18:42:24.234Z",
-  "gasDay": "2026-12-02",
+  "updated": "2026-12-04T18:42:08.984Z",
+  "gasDay": "2026-12-03",
   "status": "E",
-  "lngInventoryThousandM3": 5535.04,
-  "sendOutGWhPerDay": 4614.3,
+  "lngInventoryThousandM3": 5635.42,
+  "sendOutGWhPerDay": 4251.7,
   "maxInventoryThousandM3": 9673.62,
-  "maxSendOutGWhPerDay": 8218.7,
-  "fillPercent": 57.2
+  "maxSendOutGWhPerDay": 8218.8,
+  "fillPercent": 58.3
 }

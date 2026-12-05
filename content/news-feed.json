@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-04T18:35:19.464Z",
+  "updated": "2026-12-05T00:35:17.759Z",
   "items": [
-    {
-      "title": "University opens its first low-carbon energy centre",
-      "link": "https://www.energylivenews.com/2026/12/04/university-opens-its-first-low-carbon-energy-centre/",
-      "summary": "The decarbonisation scheme should cut carbon emissions by more than 1,000 tonnes annually \nThe post University opens its first low-carbon energy centre appeared first on Energy Live News.\n",
-      "source": "Energy Live News",
-      "topic": "carbon",
-      "published": "2026-12-04T18:00:00.000Z"
-    },
     {
       "title": "Ofgem gives green light to first wave of long duration electricity storage projects",
       "link": "https://www.ofgem.gov.uk/press-release/ofgem-gives-green-light-first-wave-long-duration-electricity-storage-projects",
@@ -18,36 +10,12 @@
       "published": "2026-12-04T12:00:00.000Z"
     },
     {
-      "title": "Watchdog to scrutinize UK grid after NESO boss quits",
-      "link": "https://www.energylivenews.com/2026/12/04/watchdog-to-scrutinize-uk-grid-after-neso-boss-quits/",
-      "summary": "It will announce next month whether officials broke rules during the summer heatwave \nThe post Watchdog to scrutinize UK grid after NESO boss quits appeared first on Energy Live News.\n",
-      "source": "Energy Live News",
-      "topic": "power",
-      "published": "2026-12-04T11:00:00.000Z"
-    },
-    {
-      "title": "World’s largest floating offshore wind farm approved",
-      "link": "https://www.energylivenews.com/2026/12/04/worlds-largest-floating-offshore-wind-farm-approved/",
-      "summary": "Scotland's 3.6GW Ossian project could generate enough electricity to power six million homes\nThe post World’s largest floating offshore wind farm approved appeared first on Energy Live News.\n",
-      "source": "Energy Live News",
-      "topic": "renewables",
-      "published": "2026-12-04T10:00:00.000Z"
-    },
-    {
       "title": "UK approves support for 7.6 GW of long-duration energy storage",
       "link": "https://renewablesnow.com/news/uk-approves-support-for-7-6-gw-of-long-duration-energy-storage-1306146?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-source/",
       "summary": "",
       "source": "Renewables Now",
       "topic": "gas",
       "published": "2026-12-04T09:20:00.000Z"
-    },
-    {
-      "title": "National Wealth Fund commits £1.2bn to National Grid’s network upgrade",
-      "link": "https://www.energylivenews.com/2026/12/04/national-wealth-fund-commits-1-2bn-to-national-grids-network-upgrade/",
-      "summary": "The money is set to strengthen the reliability, affordability and resilience of the electricity network \nThe post National Wealth Fund commits £1.2bn to National Grid’s network upgrade appeared first on Energy Live News.",
-      "source": "Energy Live News",
-      "topic": "power",
-      "published": "2026-12-04T09:00:00.000Z"
     },
     {
       "title": "Britain backs super batteries and first pumped hydro in 40 years",
@@ -320,6 +288,38 @@
       "source": "NESO",
       "topic": "policy",
       "published": "2025-12-18T12:00:00.000Z"
+    },
+    {
+      "title": "Taking an economic lens to our Future Energy Scenarios",
+      "link": "https://www.neso.energy/news/taking-economic-lens-our-future-energy-scenarios",
+      "summary": "Great Britain’s energy system is in the middle of a major energy transformation.",
+      "source": "NESO",
+      "topic": "policy",
+      "published": "2025-12-11T12:00:00.000Z"
+    },
+    {
+      "title": "Energy Explained: What happens when the clocks go back?",
+      "link": "https://www.neso.energy/news/energy-explained-what-happens-when-clocks-go-back",
+      "summary": "Craig Dyke, Director of System Operations at the National Energy System Operator, sets out how managing the impact of the autumn clock change is all in a (25 hour) day’s work for his team of engineers.",
+      "source": "NESO",
+      "topic": "policy",
+      "published": "2025-10-23T12:00:00.000Z"
+    },
+    {
+      "title": "Connections Reform: The key to unlocking GB growth",
+      "link": "https://www.neso.energy/news/connections-reform-key-unlocking-gb-growth",
+      "summary": "Connections reform underpins a once-in-a-generation opportunity to modernise Great Britain’s (GB’s) energy grid, creating a fairer, more efficient system that boosts economic growth, strengthens energy security, and acce",
+      "source": "NESO",
+      "topic": "power",
+      "published": "2025-10-16T12:00:00.000Z"
+    },
+    {
+      "title": "Winter Outlook: Complacency isn't an option",
+      "link": "https://www.neso.energy/news/winter-outlook-complacency-isnt-option",
+      "summary": "Whilst the Winter Outlook gives the best margins on the electricity system in six years, Director of Resilience and Emergency Management, Dr Deborah Petterson warns of importance of maintaining vigilance.",
+      "source": "NESO",
+      "topic": "power",
+      "published": "2025-10-08T12:00:00.000Z"
     }
   ]
 }

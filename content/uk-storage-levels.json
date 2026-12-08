@@ -1,68 +1,64 @@
 {
-  "updated": "2026-12-07T16:53:11.207Z",
-  "gasDay": "2026-12-07",
-  "stockGWh": 9852,
+  "updated": "2026-12-08T16:53:09.747Z",
+  "gasDay": "2026-12-08",
+  "stockGWh": 9949,
   "sites": [
     {
       "site": "Stublach",
       "range": "medium",
-      "gasDay": "2026-12-07",
-      "gwh": 3018
+      "gasDay": "2026-12-08",
+      "gwh": 3034
     },
     {
       "site": "Hornsea",
       "range": "medium",
-      "gasDay": "2026-12-07",
-      "gwh": 2262
+      "gasDay": "2026-12-08",
+      "gwh": 2283
     },
     {
       "site": "Aldbrough",
       "range": "medium",
-      "gasDay": "2026-12-07",
-      "gwh": 1586
+      "gasDay": "2026-12-08",
+      "gwh": 1616
     },
     {
       "site": "Holford",
       "range": "medium",
-      "gasDay": "2026-12-07",
-      "gwh": 1455
+      "gasDay": "2026-12-08",
+      "gwh": 1507
     },
     {
       "site": "Hill Top",
       "range": "medium",
-      "gasDay": "2026-12-07",
-      "gwh": 581
+      "gasDay": "2026-12-08",
+      "gwh": 565
     },
     {
       "site": "Hatfield Moor",
       "range": "medium",
-      "gasDay": "2026-12-07",
-      "gwh": 527
+      "gasDay": "2026-12-08",
+      "gwh": 521
     },
     {
       "site": "Humbly Grove",
       "range": "medium",
-      "gasDay": "2026-12-07",
+      "gasDay": "2026-12-08",
       "gwh": 256
     },
     {
       "site": "Holehouse Farm",
       "range": "medium",
-      "gasDay": "2026-12-07",
+      "gasDay": "2026-12-08",
       "gwh": 167
     },
     {
       "site": "Rough",
       "range": "long",
-      "gasDay": "2026-12-07",
+      "gasDay": "2026-12-08",
       "gwh": 0
     }
   ],
   "history": [
-    {
-      "d": "2025-11-02",
-      "gwh": 14955
-    },
     {
       "d": "2025-11-03",
       "gwh": 15272
@@ -1661,7 +1657,11 @@
     },
     {
       "d": "2026-12-07",
-      "gwh": 9852
+      "gwh": 9865
+    },
+    {
+      "d": "2026-12-08",
+      "gwh": 9949
     }
   ],
   "source": "National Gas Transmission (storage stock levels, published on behalf of storage operators)",

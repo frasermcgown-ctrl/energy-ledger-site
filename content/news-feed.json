@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-08T12:35:21.600Z",
+  "updated": "2026-12-08T18:35:19.792Z",
   "items": [
+    {
+      "title": "National Gas says network will need “significant transportation capability”",
+      "link": "https://www.energylivenews.com/2026/12/08/national-gas-says-network-will-need-significant-transportation-capability/",
+      "summary": "Although demand is dropping the peak requirements are likely to remain unchanged \nThe post National Gas says network will need “significant transportation capability” appeared first on Energy Live News.\n",
+      "source": "Energy Live News",
+      "topic": "gas",
+      "published": "2026-12-08T14:00:00.000Z"
+    },
     {
       "title": "Rise in low-carbon technology to spread network costs",
       "link": "https://www.energylivenews.com/2026/12/08/rise-in-low-carbon-technology-to-spread-network-costs/",
@@ -32,22 +40,6 @@
       "source": "Dept for Energy Security & Net Zero",
       "topic": "carbon",
       "published": "2026-12-08T09:15:06+00:00"
-    },
-    {
-      "title": "Dunkelflaute puts central Europe’s electricity grid under pressure as gas storage sits at 64%",
-      "link": "https://www.energylivenews.com/2026/12/07/dunkelflaute-puts-central-europes-electricity-grid-under-pressure-as-gas-storage-sits-at-64/",
-      "summary": "Weak winds and little sun push Europe towards gas and imports as storage sits at 64% against a five-year average of 83%\nThe post Dunkelflaute puts central Europe’s electricity grid under pressure as gas storage sits at 6",
-      "source": "Energy Live News",
-      "topic": "gas",
-      "published": "2026-12-07T17:00:00.000Z"
-    },
-    {
-      "title": "Cutting off the power costs millions more than it saves – and Australia is footing the bill",
-      "link": "https://www.energylivenews.com/2026/12/07/cutting-off-the-power-costs-millions-more-than-it-saves-and-australia-is-footing-the-bill/",
-      "summary": "Disconnecting households struggling to pay their bills costs more than it saves, analysis finds\nThe post Cutting off the power costs millions more than it saves – and Australia is footing the bill appeared first on Energ",
-      "source": "Energy Live News",
-      "topic": "power",
-      "published": "2026-12-07T16:00:00.000Z"
     },
     {
       "title": "Contracts for Difference and Capacity Market scheme: annual updates",
@@ -186,14 +178,6 @@
       "published": "2026-11-19T12:00:00.000Z"
     },
     {
-      "title": "COP31: How Ed Miliband answered Carbon Brief readers’ questions",
-      "link": "https://www.carbonbrief.org/cop31-how-ed-miliband-answered-carbon-brief-readers-questions",
-      "summary": "UK foreign secretary and COP veteran Ed Miliband spoke with Carbon Brief earlier today at COP31 in Antalya, Turkey, to…\nThe post COP31: How Ed Miliband answered Carbon Brief readers’ questions appeared first on Carbon Br",
-      "source": "Carbon Brief",
-      "topic": "policy",
-      "published": "2026-11-12T16:55:59.000Z"
-    },
-    {
       "title": "Prime Minister is right to highlight the fact that clean energy is the best route to lower bills",
       "link": "https://www.renewableuk.com/news-and-resources/press-releases/prime-minister-is-right-to-highlight-the-fact-that-clean-energy-is-the-best-route-to-lower-bills/",
       "summary": "",
@@ -208,14 +192,6 @@
       "source": "RenewableUK",
       "topic": "policy",
       "published": "2026-11-12T12:00:00.000Z"
-    },
-    {
-      "title": "Vanguard announcement is a major vote of confidence in UK offshore wind",
-      "link": "https://www.renewableuk.com/news-and-resources/press-releases/vanguard-announcement-is-a-major-vote-of-confidence-in-uk-offshore-wind/",
-      "summary": "",
-      "source": "RenewableUK",
-      "topic": "renewables",
-      "published": "2026-11-11T12:00:00.000Z"
     },
     {
       "title": "New 'circuit breaker' strategy launched to help households get out of energy debt",
@@ -320,6 +296,30 @@
       "source": "NESO",
       "topic": "carbon",
       "published": "2026-02-13T12:00:00.000Z"
+    },
+    {
+      "title": "Britain's Energy Explained: 2025 Review",
+      "link": "https://www.neso.energy/news/britains-energy-explained-2025-review",
+      "summary": "In 2025, Great Britain achieved some major milestones on our journey to ensuring a secure, affordable and clean energy system. Take a look back at where our electricity came from in 2025 and some of the notable events th",
+      "source": "NESO",
+      "topic": "power",
+      "published": "2026-01-14T12:00:00.000Z"
+    },
+    {
+      "title": "NESO’s 2026 priorities: a more secure, affordable, sustainable energy future",
+      "link": "https://www.neso.energy/news/nesos-2026-priorities-more-secure-affordable-sustainable-energy-future",
+      "summary": "2026 will bring new challenges – but our focus at NESO is unchanged. Building an energy system in Great Britain (GB) that works for people, society and our economy.",
+      "source": "NESO",
+      "topic": "policy",
+      "published": "2026-01-05T12:00:00.000Z"
+    },
+    {
+      "title": "Forget a white Christmas – 2025 could be the greenest ever",
+      "link": "https://www.neso.energy/news/forget-white-christmas-2025-could-be-greenest-ever",
+      "summary": "While many of us will be hoping for snow across Great Britain on Christmas Day to complete the pe",
+      "source": "NESO",
+      "topic": "policy",
+      "published": "2025-12-20T12:00:00.000Z"
     }
   ]
 }

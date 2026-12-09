@@ -1,19 +1,6 @@
 {
-  "updated": "2026-11-26T00:49:06.328Z",
+  "updated": "2026-12-09T00:49:07.856Z",
   "months": [
-    {
-      "month": "2025-11",
-      "days": 30,
-      "total": 209471152,
-      "categories": {
-        "Energy Imbalance": -4551231,
-        "Frequency Control": 1641824,
-        "Positive Reserve": 5876194,
-        "Constraints": 196380202,
-        "Negative Reserve": 1729173,
-        "Other": 8394990
-      }
-    },
     {
       "month": "2025-12",
       "days": 31,
@@ -159,15 +146,28 @@
     },
     {
       "month": "2026-11",
-      "days": 22,
-      "total": 218092807,
+      "days": 30,
+      "total": 470000925,
       "categories": {
-        "Energy Imbalance": 8007004,
-        "Frequency Control": 803124,
-        "Positive Reserve": 42918776,
-        "Constraints": 162085263,
-        "Negative Reserve": 76270,
-        "Other": 4202370
+        "Energy Imbalance": 13779478,
+        "Frequency Control": 1958106,
+        "Positive Reserve": 46780127,
+        "Constraints": 402330026,
+        "Negative Reserve": 692932,
+        "Other": 4460256
+      }
+    },
+    {
+      "month": "2026-12",
+      "days": 6,
+      "total": 75170749,
+      "categories": {
+        "Energy Imbalance": -5435434,
+        "Frequency Control": 1255363,
+        "Positive Reserve": 4630700,
+        "Constraints": 70716187,
+        "Negative Reserve": 369687,
+        "Other": 3634246
       }
     }
   ],

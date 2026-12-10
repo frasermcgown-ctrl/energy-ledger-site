@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-10T06:35:18.034Z",
+  "updated": "2026-12-10T12:35:20.756Z",
   "items": [
+    {
+      "title": "Wales set to drop 2035 renewable power target",
+      "link": "https://www.energylivenews.com/2026/12/10/wales-set-to-drop-2035-renewable-power-target/",
+      "summary": "A new energy strategy will focus on carbon emissions and green power projects \nThe post Wales set to drop 2035 renewable power target appeared first on Energy Live News.\n",
+      "source": "Energy Live News",
+      "topic": "carbon",
+      "published": "2026-12-10T11:00:00.000Z"
+    },
+    {
+      "title": "DESNZ monitoring and evaluation framework",
+      "link": "https://www.gov.uk/government/publications/desnz-monitoring-and-evaluation-framework",
+      "summary": "The framework sets out the department's approach to robust and proportionate monitoring and evaluation that informs strategic decisions and delivery.",
+      "source": "Dept for Energy Security & Net Zero",
+      "topic": "policy",
+      "published": "2026-12-10T10:14:25+00:00"
+    },
+    {
+      "title": "Smart Secure Electricity Systems: proposed class exemptions from the requirement to hold a load control licence",
+      "link": "https://www.gov.uk/government/publications/smart-secure-electricity-systems-proposed-class-exemptions-from-the-requirement-to-hold-a-load-control-licence",
+      "summary": "We’re seeking views on proposed class exemptions from the requirement to hold a load control licence in respect of a new load control licensing framework being introduced as part of the SSES programme under the Electrici",
+      "source": "Dept for Energy Security & Net Zero",
+      "topic": "power",
+      "published": "2026-12-10T09:30:14+00:00"
+    },
+    {
+      "title": "Energy Trends: UK renewables",
+      "link": "https://www.gov.uk/government/statistics/energy-trends-section-6-renewables",
+      "summary": "Data on the UK’s renewables sector, including capacity, electricity generation and liquid biofuels consumption.",
+      "source": "Dept for Energy Security & Net Zero",
+      "topic": "renewables",
+      "published": "2026-12-10T09:30:08+00:00"
+    },
     {
       "title": "Three suppliers secure £3.3m to expand offshore wind manufacturing in north east England",
       "link": "https://www.energylivenews.com/2026/12/09/three-suppliers-secure-3-3m-to-expand-offshore-wind-manufacturing-in-north-east-england/",
@@ -34,52 +66,12 @@
       "published": "2026-12-09T14:17:55.000Z"
     },
     {
-      "title": "European power markets are under unbelievable strain",
-      "link": "https://www.energylivenews.com/2026/12/09/european-power-markets-are-under-unbelievable-strain/",
-      "summary": "Dunkelflaute drives electricity prices to technical limits as UK issues three supply warnings in nine days\nThe post European power markets are under unbelievable strain appeared first on Energy Live News.\n",
-      "source": "Energy Live News",
-      "topic": "power",
-      "published": "2026-12-09T13:00:00.000Z"
-    },
-    {
-      "title": "Renewables obligation: certificates and generation - August 2026",
-      "link": "https://www.gov.uk/government/statistics/announcements/renewables-obligation-certificates-and-generation-august-2026",
-      "summary": "Monthly data on the number of certificates issued for generation under the Renewables Obligation.",
-      "source": "Dept for Energy Security & Net Zero",
-      "topic": "renewables",
-      "published": "2026-12-09T12:22:21+00:00"
-    },
-    {
       "title": "New report warns cancelling renewable energy contracts would damage wider British economy and push up household bills by nearly £400 a year",
       "link": "https://www.renewableuk.com/news-and-resources/press-releases/new-report-warns-cancelling-renewable-energy-contracts-would-damage-wider-british-economy-and-push-up-household-bills-by-nearly-400-a-year/",
       "summary": "",
       "source": "RenewableUK",
       "topic": "renewables",
       "published": "2026-12-09T12:00:00.000Z"
-    },
-    {
-      "title": "Flagship Energy’s Mike Stafford Energy Markets Update – 9th December",
-      "link": "https://www.energylivenews.com/2026/12/09/flagship-energys-mike-stafford-energy-markets-update-9th-december/",
-      "summary": "Mike Stafford, Senior Risk Trader at Flagship Energy provides a market update\nThe post Flagship Energy’s Mike Stafford Energy Markets Update – 9th December appeared first on Energy Live News.\n",
-      "source": "Energy Live News",
-      "topic": "policy",
-      "published": "2026-12-09T10:27:53.000Z"
-    },
-    {
-      "title": "North Sea decommissioning a continued success as deadlines met",
-      "link": "https://www.energylivenews.com/2026/12/09/north-sea-decommissioning-a-continued-success-as-deadlines-met/",
-      "summary": "More than three quarters of operators are now meeting time targets \nThe post North Sea decommissioning a continued success as deadlines met appeared first on Energy Live News.\n",
-      "source": "Energy Live News",
-      "topic": "gas",
-      "published": "2026-12-09T10:00:00.000Z"
-    },
-    {
-      "title": "UK ETS: Activity level report template",
-      "link": "https://www.gov.uk/government/publications/uk-ets-activity-level-report-template",
-      "summary": "For operators to use to submit activity level reports to their regulator.",
-      "source": "Dept for Energy Security & Net Zero",
-      "topic": "carbon",
-      "published": "2026-12-08T09:15:06+00:00"
     },
     {
       "title": "Ofgem gives green light to first wave of long duration electricity storage projects",
@@ -320,6 +312,14 @@
       "source": "NESO",
       "topic": "policy",
       "published": "2025-12-20T12:00:00.000Z"
+    },
+    {
+      "title": "Energy Explained: How inertia keeps the lights on",
+      "link": "https://www.neso.energy/news/energy-explained-how-inertia-keeps-lights",
+      "summary": "Resisting change isn’t always considered a good thing in life. But in the world of physics, it’s vital.",
+      "source": "NESO",
+      "topic": "policy",
+      "published": "2025-12-18T12:00:00.000Z"
     }
   ]
 }

@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-11T06:35:19.699Z",
+  "updated": "2026-12-11T12:35:19.561Z",
   "items": [
+    {
+      "title": "Enray Power cleared to build 60-MW battery in South West England",
+      "link": "https://renewablesnow.com/news/enray-power-cleared-to-build-60-mw-battery-in-south-west-england-1306620?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-source/",
+      "summary": "",
+      "source": "Renewables Now",
+      "topic": "renewables",
+      "published": "2026-12-11T12:24:07.000Z"
+    },
+    {
+      "title": "First energy projects connect to grid after major reforms to connections process",
+      "link": "https://www.energylivenews.com/2026/12/11/first-energy-projects-connect-to-grid-after-major-reforms-to-connections-process/",
+      "summary": "The Sanquhar II wind farm in Scotland is among the first of 1,250 projects needed by 2030\nThe post First energy projects connect to grid after major reforms to connections process appeared first on Energy Live News.\n",
+      "source": "Energy Live News",
+      "topic": "renewables",
+      "published": "2026-12-11T12:00:00.000Z"
+    },
+    {
+      "title": "First energy projects connect to Britain's electricity grid following major reforms",
+      "link": "https://www.neso.energy/news/first-energy-projects-connect-britains-electricity-grid-following-major-reforms",
+      "summary": "The first energy projects are beginning to supply electricity to Britain's transmission network following major reforms led by NESO.",
+      "source": "NESO",
+      "topic": "power",
+      "published": "2026-12-11T12:00:00.000Z"
+    },
+    {
+      "title": "Household bills could soar under Reform UK’s renewable subsidies idea",
+      "link": "https://www.energylivenews.com/2026/12/11/household-bills-could-soar-under-reform-uks-renewable-subsidies-idea/",
+      "summary": "The party says it would scrap the government’s renewable energy support if it came into power\nThe post Household bills could soar under Reform UK’s renewable subsidies idea appeared first on Energy Live News.\n",
+      "source": "Energy Live News",
+      "topic": "renewables",
+      "published": "2026-12-11T11:00:00.000Z"
+    },
+    {
+      "title": "Equitix closes UK electricity storage fund at GBP 506m",
+      "link": "https://renewablesnow.com/news/equitix-closes-uk-electricity-storage-fund-at-gbp-506m-1306587?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-source/",
+      "summary": "",
+      "source": "Renewables Now",
+      "topic": "gas",
+      "published": "2026-12-11T09:10:35.000Z"
+    },
     {
       "title": "Carbon-eating concrete is going into UK-first project",
       "link": "https://www.energylivenews.com/2026/12/10/carbon-eating-concrete-is-going-into-uk-first-project/",
@@ -32,30 +72,6 @@
       "source": "Energy Live News",
       "topic": "power",
       "published": "2026-12-10T15:00:00.000Z"
-    },
-    {
-      "title": "RenewableUK welcomes moves to strengthen European cooperation on building joint clean energy projects and cross-border grid in the North Sea",
-      "link": "https://www.renewableuk.com/news-and-resources/press-releases/renewableuk-welcomes-moves-to-strengthen-european-cooperation-on-building-joint-clean-energy-projects-and-cross-border-grid-in-the-north-sea/",
-      "summary": "",
-      "source": "RenewableUK",
-      "topic": "gas",
-      "published": "2026-12-10T12:00:00.000Z"
-    },
-    {
-      "title": "RenewableUK welcomes Government’s Energy Resilience Strategy",
-      "link": "https://www.renewableuk.com/news-and-resources/press-releases/renewableuk-welcomes-government-s-energy-resilience-strategy/",
-      "summary": "",
-      "source": "RenewableUK",
-      "topic": "renewables",
-      "published": "2026-12-10T12:00:00.000Z"
-    },
-    {
-      "title": "Wales set to drop 2035 renewable power target",
-      "link": "https://www.energylivenews.com/2026/12/10/wales-set-to-drop-2035-renewable-power-target/",
-      "summary": "A new energy strategy will focus on carbon emissions and green power projects \nThe post Wales set to drop 2035 renewable power target appeared first on Energy Live News.\n",
-      "source": "Energy Live News",
-      "topic": "carbon",
-      "published": "2026-12-10T11:00:00.000Z"
     },
     {
       "title": "DESNZ monitoring and evaluation framework",
@@ -90,36 +106,12 @@
       "published": "2026-12-09T15:14:00+00:00"
     },
     {
-      "title": "Statutory security of supply report: 2026",
-      "link": "https://www.gov.uk/government/publications/statutory-security-of-supply-report-2026",
-      "summary": "Annual report to Parliament on the supply of electricity, gas and oil to meet the demands of consumers in Great Britain.",
-      "source": "Dept for Energy Security & Net Zero",
-      "topic": "gas",
-      "published": "2026-12-09T15:13:51+00:00"
-    },
-    {
-      "title": "New report warns cancelling renewable energy contracts would damage wider British economy and push up household bills by nearly £400 a year",
-      "link": "https://www.renewableuk.com/news-and-resources/press-releases/new-report-warns-cancelling-renewable-energy-contracts-would-damage-wider-british-economy-and-push-up-household-bills-by-nearly-400-a-year/",
-      "summary": "",
-      "source": "RenewableUK",
-      "topic": "renewables",
-      "published": "2026-12-09T12:00:00.000Z"
-    },
-    {
       "title": "Ofgem gives green light to first wave of long duration electricity storage projects",
       "link": "https://www.ofgem.gov.uk/press-release/ofgem-gives-green-light-first-wave-long-duration-electricity-storage-projects",
       "summary": "Ofgem has today confirmed that 16 long duration electricity storage projects have been approved under its new cap and floor scheme.",
       "source": "Ofgem",
       "topic": "gas",
       "published": "2026-12-04T12:00:00.000Z"
-    },
-    {
-      "title": "Scotland approves 3.6-GW Ossian floating offshore wind array",
-      "link": "https://renewablesnow.com/news/scotland-approves-3-6-gw-ossian-floating-offshore-wind-array-1306091?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-source/",
-      "summary": "",
-      "source": "Renewables Now",
-      "topic": "renewables",
-      "published": "2026-12-03T12:17:59.000Z"
     },
     {
       "title": "Energy supplier pays £1.2 million for charging unfair prices to new business customers",
@@ -138,25 +130,9 @@
       "published": "2026-12-02T12:00:00.000Z"
     },
     {
-      "title": "New report shows Contracts for Difference will support £190 billion of investment in clean power",
-      "link": "https://www.renewableuk.com/news-and-resources/press-releases/new-report-shows-contracts-for-difference-will-support-190-billion-of-investment-in-clean-power/",
-      "summary": "",
-      "source": "RenewableUK",
-      "topic": "renewables",
-      "published": "2026-12-02T12:00:00.000Z"
-    },
-    {
       "title": "Why have we seen more electricity notices and higher balancing costs",
       "link": "https://www.neso.energy/news/why-have-we-seen-more-electricity-notices-and-higher-balancing-costs",
       "summary": "As Great Britain's energy mix becomes more diverse, the way we operate the electricity system is",
-      "source": "NESO",
-      "topic": "power",
-      "published": "2026-11-30T12:00:00.000Z"
-    },
-    {
-      "title": "NESO and Poland’s PSE join forces to strengthen energy security",
-      "link": "https://www.neso.energy/news/neso-and-polands-pse-join-forces-strengthen-energy-security",
-      "summary": "NESO and Poland’s electricity system operator, Polskie Sieci Elektroenergetyczne (PSE), have agreed a new partnership to share expertise on keeping electricity systems secure and resilient.",
       "source": "NESO",
       "topic": "power",
       "published": "2026-11-30T12:00:00.000Z"
@@ -168,38 +144,6 @@
       "source": "Ofgem",
       "topic": "policy",
       "published": "2026-11-25T12:00:00.000Z"
-    },
-    {
-      "title": "RenewableUK comment on energy price cap announcement",
-      "link": "https://www.renewableuk.com/news-and-resources/press-releases/renewableuk-comment-on-energy-price-cap-announcement/",
-      "summary": "",
-      "source": "RenewableUK",
-      "topic": "renewables",
-      "published": "2026-11-25T12:00:00.000Z"
-    },
-    {
-      "title": "Green Volt’s turbine deal and port investment announcement is a major step forward for UK’s floating offshore wind industry",
-      "link": "https://www.renewableuk.com/news-and-resources/press-releases/green-volt-s-turbine-deal-and-port-investment-announcement-is-a-major-step-forward-for-uk-s-floating-offshore-wind-industry/",
-      "summary": "",
-      "source": "RenewableUK",
-      "topic": "renewables",
-      "published": "2026-11-24T12:00:00.000Z"
-    },
-    {
-      "title": "RenewableUK welcomes First Secretary’s focus on affordable electricity",
-      "link": "https://www.renewableuk.com/news-and-resources/press-releases/renewableuk-welcomes-first-secretary-s-focus-on-affordable-electricity/",
-      "summary": "",
-      "source": "RenewableUK",
-      "topic": "renewables",
-      "published": "2026-11-23T12:00:00.000Z"
-    },
-    {
-      "title": "RenewableUK welcomes landmark agreement to link UK and EU carbon markets",
-      "link": "https://www.renewableuk.com/news-and-resources/press-releases/renewableuk-welcomes-landmark-agreement-to-link-uk-and-eu-carbon-markets/",
-      "summary": "",
-      "source": "RenewableUK",
-      "topic": "renewables",
-      "published": "2026-11-20T12:00:00.000Z"
     },
     {
       "title": "New 'circuit breaker' strategy launched to help households get out of energy debt",
@@ -320,6 +264,62 @@
       "source": "NESO",
       "topic": "policy",
       "published": "2026-01-05T12:00:00.000Z"
+    },
+    {
+      "title": "Forget a white Christmas – 2025 could be the greenest ever",
+      "link": "https://www.neso.energy/news/forget-white-christmas-2025-could-be-greenest-ever",
+      "summary": "While many of us will be hoping for snow across Great Britain on Christmas Day to complete the pe",
+      "source": "NESO",
+      "topic": "policy",
+      "published": "2025-12-20T12:00:00.000Z"
+    },
+    {
+      "title": "Energy Explained: How inertia keeps the lights on",
+      "link": "https://www.neso.energy/news/energy-explained-how-inertia-keeps-lights",
+      "summary": "Resisting change isn’t always considered a good thing in life. But in the world of physics, it’s vital.",
+      "source": "NESO",
+      "topic": "policy",
+      "published": "2025-12-18T12:00:00.000Z"
+    },
+    {
+      "title": "Taking an economic lens to our Future Energy Scenarios",
+      "link": "https://www.neso.energy/news/taking-economic-lens-our-future-energy-scenarios",
+      "summary": "Great Britain’s energy system is in the middle of a major energy transformation.",
+      "source": "NESO",
+      "topic": "policy",
+      "published": "2025-12-11T12:00:00.000Z"
+    },
+    {
+      "title": "Energy Explained: What happens when the clocks go back?",
+      "link": "https://www.neso.energy/news/energy-explained-what-happens-when-clocks-go-back",
+      "summary": "Craig Dyke, Director of System Operations at the National Energy System Operator, sets out how managing the impact of the autumn clock change is all in a (25 hour) day’s work for his team of engineers.",
+      "source": "NESO",
+      "topic": "policy",
+      "published": "2025-10-23T12:00:00.000Z"
+    },
+    {
+      "title": "Connections Reform: The key to unlocking GB growth",
+      "link": "https://www.neso.energy/news/connections-reform-key-unlocking-gb-growth",
+      "summary": "Connections reform underpins a once-in-a-generation opportunity to modernise Great Britain’s (GB’s) energy grid, creating a fairer, more efficient system that boosts economic growth, strengthens energy security, and acce",
+      "source": "NESO",
+      "topic": "power",
+      "published": "2025-10-16T12:00:00.000Z"
+    },
+    {
+      "title": "Winter Outlook: Complacency isn't an option",
+      "link": "https://www.neso.energy/news/winter-outlook-complacency-isnt-option",
+      "summary": "Whilst the Winter Outlook gives the best margins on the electricity system in six years, Director of Resilience and Emergency Management, Dr Deborah Petterson warns of importance of maintaining vigilance.",
+      "source": "NESO",
+      "topic": "power",
+      "published": "2025-10-08T12:00:00.000Z"
+    },
+    {
+      "title": "Fintan Slye: Reflects on the first year of the National Energy System Operator",
+      "link": "https://www.neso.energy/news/fintan-slye-reflects-first-year-national-energy-system-operator",
+      "summary": "A year ago today, on 1 October 2025, with support from government, industry and customers, the National Energy System Operator (NESO) was born.",
+      "source": "NESO",
+      "topic": "policy",
+      "published": "2025-10-01T12:00:00.000Z"
     }
   ]
 }

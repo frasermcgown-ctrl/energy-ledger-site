@@ -1,61 +1,31 @@
 {
-  "updated": "2026-12-11T16:53:10.423Z",
+  "updated": "2026-12-11T19:53:23.294Z",
   "gasDay": "2026-12-11",
   "stockGWh": 11316,
   "sites": [
     {
-      "site": "Stublach",
-      "range": "medium",
-      "gasDay": "2026-12-11",
-      "gwh": 3494
-    },
-    {
-      "site": "Hornsea",
-      "range": "medium",
-      "gasDay": "2026-12-11",
-      "gwh": 2360
-    },
-    {
-      "site": "Holford",
-      "range": "medium",
-      "gasDay": "2026-12-11",
-      "gwh": 2068
-    },
-    {
       "site": "Aldbrough",
       "range": "medium",
       "gasDay": "2026-12-11",
-      "gwh": 1832
+      "gwh": 1831978
     },
     {
       "site": "Hill Top",
       "range": "medium",
       "gasDay": "2026-12-11",
-      "gwh": 570
+      "gwh": 570180
     },
     {
       "site": "Hatfield Moor",
       "range": "medium",
       "gasDay": "2026-12-11",
-      "gwh": 509
-    },
-    {
-      "site": "Humbly Grove",
-      "range": "medium",
-      "gasDay": "2026-12-11",
-      "gwh": 315
+      "gwh": 508817
     },
     {
       "site": "Holehouse Farm",
       "range": "medium",
       "gasDay": "2026-12-11",
-      "gwh": 167
-    },
-    {
-      "site": "Rough",
-      "range": "long",
-      "gasDay": "2026-12-11",
-      "gwh": 0
+      "gwh": 167356
     }
   ],
   "history": [

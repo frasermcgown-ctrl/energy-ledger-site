@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-11T18:35:21.547Z",
+  "updated": "2026-12-12T00:35:18.783Z",
   "items": [
-    {
-      "title": "Links between cancer and domestic gas use shows need for electrification – says Committee Chair",
-      "link": "https://www.energylivenews.com/2026/12/11/links-between-cancer-and-domestic-gas-use-shows-need-for-electrification-says-committee-chair/",
-      "summary": "Links have been made between domestic gas use in home heating and cooking and leukaemia \nThe post Links between cancer and domestic gas use shows need for electrification – says Committee Chair appeared first on Energy L",
-      "source": "Energy Live News",
-      "topic": "gas",
-      "published": "2026-12-11T14:00:00.000Z"
-    },
     {
       "title": "Enray Power cleared to build 60-MW battery in South West England",
       "link": "https://renewablesnow.com/news/enray-power-cleared-to-build-60-mw-battery-in-south-west-england-1306620?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-source/",
@@ -18,28 +10,12 @@
       "published": "2026-12-11T12:24:07.000Z"
     },
     {
-      "title": "First energy projects connect to grid after major reforms to connections process",
-      "link": "https://www.energylivenews.com/2026/12/11/first-energy-projects-connect-to-grid-after-major-reforms-to-connections-process/",
-      "summary": "The Sanquhar II wind farm in Scotland is among the first of 1,250 projects needed by 2030\nThe post First energy projects connect to grid after major reforms to connections process appeared first on Energy Live News.\n",
-      "source": "Energy Live News",
-      "topic": "renewables",
-      "published": "2026-12-11T12:00:00.000Z"
-    },
-    {
       "title": "First energy projects connect to Britain's electricity grid following major reforms",
       "link": "https://www.neso.energy/news/first-energy-projects-connect-britains-electricity-grid-following-major-reforms",
       "summary": "The first energy projects are beginning to supply electricity to Britain's transmission network following major reforms led by NESO.",
       "source": "NESO",
       "topic": "power",
       "published": "2026-12-11T12:00:00.000Z"
-    },
-    {
-      "title": "Household bills could soar under Reform UK’s renewable subsidies idea",
-      "link": "https://www.energylivenews.com/2026/12/11/household-bills-could-soar-under-reform-uks-renewable-subsidies-idea/",
-      "summary": "The party says it would scrap the government’s renewable energy support if it came into power\nThe post Household bills could soar under Reform UK’s renewable subsidies idea appeared first on Energy Live News.\n",
-      "source": "Energy Live News",
-      "topic": "renewables",
-      "published": "2026-12-11T11:00:00.000Z"
     },
     {
       "title": "Equitix closes UK electricity storage fund at GBP 506m",
@@ -320,6 +296,30 @@
       "source": "NESO",
       "topic": "policy",
       "published": "2025-12-20T12:00:00.000Z"
+    },
+    {
+      "title": "Energy Explained: How inertia keeps the lights on",
+      "link": "https://www.neso.energy/news/energy-explained-how-inertia-keeps-lights",
+      "summary": "Resisting change isn’t always considered a good thing in life. But in the world of physics, it’s vital.",
+      "source": "NESO",
+      "topic": "policy",
+      "published": "2025-12-18T12:00:00.000Z"
+    },
+    {
+      "title": "Taking an economic lens to our Future Energy Scenarios",
+      "link": "https://www.neso.energy/news/taking-economic-lens-our-future-energy-scenarios",
+      "summary": "Great Britain’s energy system is in the middle of a major energy transformation.",
+      "source": "NESO",
+      "topic": "policy",
+      "published": "2025-12-11T12:00:00.000Z"
+    },
+    {
+      "title": "Energy Explained: What happens when the clocks go back?",
+      "link": "https://www.neso.energy/news/energy-explained-what-happens-when-clocks-go-back",
+      "summary": "Craig Dyke, Director of System Operations at the National Energy System Operator, sets out how managing the impact of the autumn clock change is all in a (25 hour) day’s work for his team of engineers.",
+      "source": "NESO",
+      "topic": "policy",
+      "published": "2025-10-23T12:00:00.000Z"
     }
   ]
 }

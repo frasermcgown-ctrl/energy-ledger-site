@@ -1,6 +1,207 @@
 {
   "weeks": [
     {
+      "week_commencing": "2026-12-14",
+      "issued": "2026-12-14",
+      "headline": "Wind output starts the week high, with Elexon forecasting up to 19.6 GW on Monday and 18.5 GW on Tuesday. Local winds are patchier on Wednesday before low pressure approaches from the west on Thursday, pointing to a wet and windy end to the working week. The forecasts show no multi-day calm spell, though confidence falls sharply after Thursday.",
+      "summary": "A mild, well-supplied start, then cooler and unsettled into the weekend.",
+      "review": "",
+      "days": [
+        {
+          "day": "Mon 14",
+          "offshore": "Strong",
+          "offshore_note": "Elexon total wind up to 19.6 GW; coasts 9–21 mph",
+          "onshore": "Moderate",
+          "onshore_note": "Wick 9–11, Llandrindod 7–11 mph",
+          "solar": "Moderate",
+          "solar_note": "Sunny intervals, Cambridge",
+          "temperature": "Highs 11–14°C, lows 7–11°C",
+          "outlook": "Very mild. Wet and windy in the north, brighter elsewhere."
+        },
+        {
+          "day": "Tue 15",
+          "offshore": "Strong",
+          "offshore_note": "Elexon 14.5–18.5 GW; coasts 5–14 mph",
+          "onshore": "Moderate",
+          "onshore_note": "Wick 11–13, Llandrindod 6–11 mph",
+          "solar": "Moderate",
+          "solar_note": "Bright spells",
+          "temperature": "Highs 9–14°C, lows 5–11°C",
+          "outlook": "Rain moves south into England and Wales; brighter further north."
+        },
+        {
+          "day": "Wed 16",
+          "offshore": "Strong",
+          "offshore_note": "Elexon 13.3–15.8 GW (to 21:00 UTC); coasts 7–19 mph",
+          "onshore": "Moderate",
+          "onshore_note": "Wick 9–13, Llandrindod 3–9 mph",
+          "solar": "Low",
+          "solar_note": "Cloud and rain",
+          "temperature": "Highs 7–13°C, lows 3–6°C",
+          "outlook": "Rain sweeps south-east, then sunny spells and showers. Turning cooler."
+        },
+        {
+          "day": "Thu 17",
+          "offshore": "Moderate",
+          "offshore_note": "Gusts 34–41 mph; Bridlington 7–15 mph to 18:00",
+          "onshore": "Moderate",
+          "onshore_note": "Gusts: Wick 40, Llandrindod 36 mph",
+          "solar": "Moderate",
+          "solar_note": "Sunny intervals, Cambridge",
+          "temperature": "Highs 8–9°C, lows 6–8°C",
+          "outlook": "Low pressure approaches from the west; winds picking up."
+        },
+        {
+          "day": "Fri 18",
+          "offshore": "Strong",
+          "offshore_note": "Gusts 34–43 mph",
+          "onshore": "Moderate",
+          "onshore_note": "Gusts: Wick 43, Llandrindod 32 mph",
+          "solar": "Low",
+          "solar_note": "",
+          "temperature": "Highs 8–10°C, lows 4–5°C",
+          "outlook": "Wet and windy end to the working week."
+        },
+        {
+          "day": "Sat 19",
+          "offshore": "Moderate",
+          "offshore_note": "Gusts 25–38 mph",
+          "onshore": "Moderate",
+          "onshore_note": "Gusts: Wick 29, Llandrindod 30 mph",
+          "solar": "Low",
+          "solar_note": "",
+          "temperature": "Highs 7–10°C, lows 4–5°C",
+          "outlook": "Rain, heavy at times in East Anglia. Lower confidence."
+        },
+        {
+          "day": "Sun 20",
+          "offshore": "Moderate",
+          "offshore_note": "Gusts 26–34 mph",
+          "onshore": "Moderate",
+          "onshore_note": "Gusts: Wick 26, Llandrindod 33 mph",
+          "solar": "Low",
+          "solar_note": "",
+          "temperature": "Highs 7–8°C, lows 4–5°C",
+          "outlook": "Cooler with light rain. Lower confidence."
+        }
+      ],
+      "table_note": "Coastal speeds are measured near ground level and understate wind at turbine height. Thursday to Sunday ratings rest mainly on peak gusts and the Met Office outlook, so treat them as indicative.",
+      "buyers": [
+        {
+          "label": "High-wind periods",
+          "text": "Monday and Tuesday are the likeliest days for softer day-ahead prices, with some very low or even negative half-hours possible overnight. Peak gusts in the forecasts are 43 mph, below the level of about 55 mph where storm shutdowns become a concern."
+        },
+        {
+          "label": "Low-wind risk",
+          "text": "No prolonged lull is in sight. Wednesday is the softest point in the Elexon data, though 13.3 GW at the low end is still substantial. Gas may take a somewhat larger share then, with a slightly firmer evening peak."
+        },
+        {
+          "label": "Demand",
+          "text": "Highs of up to 14°C on Monday and Tuesday should hold down heating demand. It gets cooler from Wednesday, with highs of 7–8°C by Sunday, so evening demand is likely to rise."
+        },
+        {
+          "label": "For buyers",
+          "text": "On day-ahead or half-hourly pass-through terms, cheaper periods are more likely early in the week than later, when it is colder and the wind forecast less certain. One week's weather has no direct effect on prices already fixed."
+        }
+      ],
+      "areas": [
+        {
+          "title": "Offshore wind: North Sea and Irish Sea",
+          "text": "Moray Firth (Beatrice, Moray East): Wick has 9–13 mph from Monday to Wednesday, with gusts up to 43 mph on Friday. Firth of Forth (Seagreen, Neart na Gaoithe): Dunbar sees 11–17 mph on Monday and 9–13 mph on Tuesday and Wednesday. Gusts reach 34 mph on Thursday and Friday. Hornsea and Dogger Bank: Bridlington shows 7–15 mph from Monday to Thursday, with gusts to 39 mph on Friday. East Anglia offshore zone: Lowestoft ranges from 7 to 19 mph up to Wednesday, when conditions vary most. Later wind speeds were not available. Irish Sea (Walney, West of Duddon Sands): Barrow-in-Furness has 15–21 mph on Monday and 5–13 mph on Tuesday and Wednesday, then gusts of 41 mph on Thursday and Friday."
+        },
+        {
+          "title": "Scotland: onshore wind and hydro",
+          "text": "The Met Office has wet and windy weather across northern and north-western areas on Monday, with heavy rain in places. That should help hydro inflows. With national wind output high early in the week, Scottish transmission limits could force some wind to be turned down."
+        },
+        {
+          "title": "Wales and northern England",
+          "text": "Llandrindod Wells eases from 7–11 mph on Monday to 3–9 mph on Wednesday, the lightest reading in this week's data. Gusts of 30–36 mph follow from Thursday to Sunday. In the north-west, Barrow is breeziest on Monday."
+        },
+        {
+          "title": "Solar: south and east England",
+          "text": "Cambridge has sunny intervals on Monday, Tuesday and Thursday, cloud on Wednesday and light rain from Friday to Sunday. Mid-December solar output is small in any case and does nothing for the after-dark evening peak."
+        }
+      ],
+      "watch": [
+        {
+          "when": "Wed 16 Dec",
+          "text": "Whether Elexon's updates still show roughly 13–16 GW of wind as the rain band moves south-east."
+        },
+        {
+          "when": "Thu 17 Dec",
+          "text": "The timing and track of the low from the west, which will decide how windy Friday gets."
+        },
+        {
+          "when": "18-19 Dec",
+          "text": "Any new Met Office warnings. None were listed on Sunday night, although the page cautioned that its warnings might be out of date."
+        },
+        {
+          "when": "17-26 Dec",
+          "text": "The Met Office long-range forecast is changeable, with bands of rain, possible strong winds and temperatures near or slightly above average. Colder air may at times affect the north."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Met Office 7-day forecast: Wick",
+          "url": "https://weather.metoffice.gov.uk/forecast/gfmu3ws34"
+        },
+        {
+          "label": "Met Office 7-day forecast: Dunbar",
+          "url": "https://weather.metoffice.gov.uk/forecast/gcynwfb7z"
+        },
+        {
+          "label": "Met Office 7-day forecast: Bridlington",
+          "url": "https://weather.metoffice.gov.uk/forecast/gcxgetbkx"
+        },
+        {
+          "label": "Met Office 7-day forecast: Lowestoft",
+          "url": "https://weather.metoffice.gov.uk/forecast/u134xcy4j"
+        },
+        {
+          "label": "Met Office 7-day forecast: Barrow-in-Furness",
+          "url": "https://weather.metoffice.gov.uk/forecast/gcteyf1nd"
+        },
+        {
+          "label": "Met Office 7-day forecast: Llandrindod Wells",
+          "url": "https://weather.metoffice.gov.uk/forecast/gcm95nm2h"
+        },
+        {
+          "label": "Met Office 7-day forecast: Cambridge",
+          "url": "https://weather.metoffice.gov.uk/forecast/u1214b469"
+        },
+        {
+          "label": "Met Office five-day UK summary (14 December)",
+          "url": "https://www.metoffice.gov.uk/"
+        },
+        {
+          "label": "Met Office UK forecast and outlook",
+          "url": "https://weather.metoffice.gov.uk/forecast/uk"
+        },
+        {
+          "label": "Met Office long-range forecast",
+          "url": "https://weather.metoffice.gov.uk/long-range-forecast"
+        },
+        {
+          "label": "Met Office UK weather warnings",
+          "url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings"
+        },
+        {
+          "label": "Met Office shipping forecast",
+          "url": "https://weather.metoffice.gov.uk/specialist-forecasts/coast-and-sea/shipping-forecast"
+        },
+        {
+          "label": "Elexon national wind generation forecast",
+          "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/WINDFOR"
+        },
+        {
+          "label": "Elexon peak wind forecast",
+          "url": "https://data.elexon.co.uk/bmrs/api/v1/forecast/generation/wind/peak"
+        }
+      ],
+      "caveats": "The shipping forecast retrieved was issued on 13 December and had expired, so it is not used in the ratings. The UK outlook, long-range and warnings pages were copies from 13 December or earlier. Hourly wind speeds at the location pages mostly stopped at Wednesday.",
+      "substack_url": ""
+    },
+    {
       "week_commencing": "2026-11-30",
       "issued": "2026-11-30",
       "headline": "Wind output starts the week high. The Elexon forecast has national wind at about 20 GW on Monday and 18 GW on Tuesday, with heavy rain and southerly gales across the western half of Britain. From Wednesday the Atlantic pattern gives way to high pressure, and the forecast for Wednesday falls to around 10 GW by the evening. The Met Office expects high pressure to dominate from Friday 4 December, which points to a cold, still spell with frost and fog.",

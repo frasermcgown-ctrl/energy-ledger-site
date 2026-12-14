@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T18:21:08.155Z",
-  "publishedTime": "2026-12-14T18:11:25+00:00",
+  "updated": "2026-12-14T21:21:07.366Z",
+  "publishedTime": "2026-12-14T21:11:25+00:00",
   "currentGasDay": "2026-12-14",
   "sites": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "name": "EASINGTON ROUGH ST",
-      "flowRate": 2.868
+      "flowRate": 2.66
     },
     {
       "name": "HILLTOP",
@@ -54,31 +54,31 @@
         },
         {
           "name": "BACTON SEAL",
-          "flow": 5.188
+          "flow": 5.137
         },
         {
           "name": "BACTON SHELL",
-          "flow": 4.07
+          "flow": 3.901
         },
         {
           "name": "EASINGTON DIMLINGTON",
-          "flow": 3.644
+          "flow": 3.473
         },
         {
           "name": "EASINGTON LANGELED",
-          "flow": 66.27
+          "flow": 63.82
         },
         {
           "name": "EASINGTON ROUGH ST",
-          "flow": 2.868
+          "flow": 2.66
         },
         {
           "name": "GRAIN NTS 1",
-          "flow": 4.478
+          "flow": 4.044
         },
         {
           "name": "GRAIN NTS 2",
-          "flow": 15.758
+          "flow": 15.942
         },
         {
           "name": "HILLTOP",
@@ -98,23 +98,23 @@
         },
         {
           "name": "MILFORD HAVEN - DRAGON",
-          "flow": 24.489
+          "flow": 23.734
         },
         {
           "name": "MILFORD HAVEN - SOUTH HOOK",
-          "flow": 38.563
+          "flow": 38.361
         },
         {
           "name": "ST FERGUS MOBIL",
-          "flow": 6.792
+          "flow": 6.84
         },
         {
           "name": "ST FERGUS NSMP",
-          "flow": 17.318
+          "flow": 17.294
         },
         {
           "name": "ST FERGUS SHELL",
-          "flow": 26.152
+          "flow": 26.005
         },
         {
           "name": "STUBLACH",
@@ -122,11 +122,11 @@
         },
         {
           "name": "TEESSIDE CATS",
-          "flow": 15.61
+          "flow": 15.696
         },
         {
           "name": "TEESSIDE PX",
-          "flow": 7.777
+          "flow": 7.826
         },
         {
           "name": "THEDDLETHORPE",
@@ -143,7 +143,7 @@
         },
         {
           "name": "BACTON UKCS Terminal",
-          "flow": 17.76
+          "flow": 17.539
         },
         {
           "name": "BARROW TERMINAL",
@@ -151,23 +151,23 @@
         },
         {
           "name": "EASINGTON TERMINAL",
-          "flow": 72.782
+          "flow": 69.953
         },
         {
           "name": "ISLE OF GRAIN TERMINAL",
-          "flow": 23.122
+          "flow": 23.052
         },
         {
           "name": "MILFORD HAVEN TERMINAL",
-          "flow": 62.766
+          "flow": 61.867
         },
         {
           "name": "ST FERGUS TERMINAL",
-          "flow": 50.262
+          "flow": 50.139
         },
         {
           "name": "TEESSIDE TERMINAL",
-          "flow": 23.387
+          "flow": 23.522
         },
         {
           "name": "THEDDLETHORPE TERMINAL",
@@ -180,7 +180,7 @@
       "sites": [
         {
           "name": "TOTAL SUPPLY",
-          "flow": 250.534
+          "flow": 246.496
         }
       ]
     },
@@ -189,23 +189,23 @@
       "sites": [
         {
           "name": "Industrial Demand Flow",
-          "flow": 2.215
+          "flow": 2.181
         },
         {
           "name": "Interconnector Export Demand Flow",
-          "flow": 20.4
+          "flow": 16.8
         },
         {
           "name": "LDZ Offtake Flow",
-          "flow": 179.883
+          "flow": 162.745
         },
         {
           "name": "Power Station Demand Flow",
-          "flow": 61.897
+          "flow": 34.884
         },
         {
           "name": "Storage Demand Flow",
-          "flow": 1.704
+          "flow": 19.856
         }
       ]
     },
@@ -222,7 +222,7 @@
         },
         {
           "name": "Moffat Export",
-          "flow": 20.4
+          "flow": 16.8
         }
       ]
     },
@@ -231,7 +231,7 @@
       "sites": [
         {
           "name": "NTS Demand Flow",
-          "flow": 266.139
+          "flow": 237.815
         }
       ]
     },
@@ -240,7 +240,7 @@
       "sites": [
         {
           "name": "NTS Actual Linepack",
-          "flow": 340.623
+          "flow": 339.247
         }
       ]
     }

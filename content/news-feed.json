@@ -1,13 +1,37 @@
 {
-  "updated": "2026-12-15T12:35:19.145Z",
+  "updated": "2026-12-15T18:35:20.867Z",
   "items": [
     {
-      "title": "Government sets out new clear vision for UK's hydrogen industry",
-      "link": "https://www.gov.uk/government/news/government-sets-out-new-clear-vision-for-uks-hydrogen-industry",
-      "summary": "The new, clear vision for the UK's hydrogen industry is aimed at supporting reindustrialisation, cutting emissions and securing jobs for communities.",
+      "title": "Evaluation of the UK Emissions Trading Scheme: Phase 2",
+      "link": "https://www.gov.uk/government/publications/evaluation-of-the-uk-emissions-trading-scheme-phase-2",
+      "summary": "Findings from the independent Phase 2 evaluation of the UK Emissions Trading Scheme, covering the industry, aviation and power sectors.",
       "source": "Dept for Energy Security & Net Zero",
       "topic": "carbon",
-      "published": "2026-12-15T11:14:48+00:00"
+      "published": "2026-12-15T17:05:01+00:00"
+    },
+    {
+      "title": "UK grid marks 100 years as network operators prepare to invest in infrastructure",
+      "link": "https://www.energylivenews.com/2026/12/15/uk-grid-marks-100-years/",
+      "summary": "Operators want to ensure the grid can meet the country's future demand for clean and affordable energy\nThe post UK grid marks 100 years as network operators prepare to invest in infrastructure appeared first on Energy Li",
+      "source": "Energy Live News",
+      "topic": "power",
+      "published": "2026-12-15T17:00:00.000Z"
+    },
+    {
+      "title": "UK govt updates H2 policy, consults on 3rd Hydrogen Allocation Round",
+      "link": "https://renewablesnow.com/news/uk-govt-updates-h2-policy-consults-on-3rd-hydrogen-allocation-round-1306826?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-source/",
+      "summary": "",
+      "source": "Renewables Now",
+      "topic": "renewables",
+      "published": "2026-12-15T16:00:54.000Z"
+    },
+    {
+      "title": "Datacentres blamed for Ireland’s high electricity bills",
+      "link": "https://www.energylivenews.com/2026/12/15/datacentres-blamed-for-irelands-high-electricity-bills/",
+      "summary": "Half of Dublin’s and 23% of the country’s electricity is used by the facilities \nThe post Datacentres blamed for Ireland’s high electricity bills appeared first on Energy Live News.\n",
+      "source": "Energy Live News",
+      "topic": "power",
+      "published": "2026-12-15T13:00:00.000Z"
     },
     {
       "title": "Norwegian operator reduces power export capacity to UK",
@@ -16,30 +40,6 @@
       "source": "Energy Live News",
       "topic": "power",
       "published": "2026-12-15T11:00:00.000Z"
-    },
-    {
-      "title": "UK hydrogen strategy",
-      "link": "https://www.gov.uk/government/collections/uk-hydrogen-strategy",
-      "summary": "Information and updates relating to UK hydrogen strategy.",
-      "source": "Dept for Energy Security & Net Zero",
-      "topic": "renewables",
-      "published": "2026-12-15T10:53:54+00:00"
-    },
-    {
-      "title": "Hydrogen policy update: December 2026",
-      "link": "https://www.gov.uk/government/publications/hydrogen-policy-update-december-2026",
-      "summary": "The government's near-term view for hydrogen, setting out priority end uses.",
-      "source": "Dept for Energy Security & Net Zero",
-      "topic": "renewables",
-      "published": "2026-12-15T10:32:47+00:00"
-    },
-    {
-      "title": "Hydrogen Allocation Round 3: market engagement",
-      "link": "https://www.gov.uk/government/consultations/hydrogen-allocation-round-3-market-engagement",
-      "summary": "We're seeking views on our proposed approach to a potential third Hydrogen Allocation Round (HAR3) to support new low carbon hydrogen production projects.",
-      "source": "Dept for Energy Security & Net Zero",
-      "topic": "renewables",
-      "published": "2026-12-15T10:25:00+00:00"
     },
     {
       "title": "From sewage to shipping fuel: £2.9m boost for green methanol project",
@@ -64,38 +64,6 @@
       "source": "Energy Live News",
       "topic": "policy",
       "published": "2026-12-14T17:00:00.000Z"
-    },
-    {
-      "title": "The Smarta Weekly Market Update – 14th December 2026",
-      "link": "https://www.energylivenews.com/2026/12/14/the-smarta-weekly-market-update-14th-december-2026/",
-      "summary": "Stay ahead of UK energy markets with Smarta Energy’s weekly update, covering key price movements, market drivers, risks and what they mean for businesses\nThe post The Smarta Weekly Market Update – 14th December 2026 appe",
-      "source": "Energy Live News",
-      "topic": "policy",
-      "published": "2026-12-14T15:11:26.000Z"
-    },
-    {
-      "title": "Suspected cyberattack disrupts UK’s nuclear fusion research authority",
-      "link": "https://www.energylivenews.com/2026/12/14/suspected-cyberattack-disrupts-uks-nuclear-fusion-research-authority/",
-      "summary": "The breach comes as the UK government warns of growing cyber threats to critical infrastructure\nThe post Suspected cyberattack disrupts UK’s nuclear fusion research authority appeared first on Energy Live News.\n",
-      "source": "Energy Live News",
-      "topic": "renewables",
-      "published": "2026-12-14T15:00:00.000Z"
-    },
-    {
-      "title": "MPs launch inquiry into energy system reform amid power supply concern",
-      "link": "https://www.energylivenews.com/2026/12/14/mps-launch-inquiry-into-energy-system-reform-amid-power-supply-concern/",
-      "summary": "A Committee will examine how reform could deliver a more secure, affordable and low-carbon system \nThe post MPs launch inquiry into energy system reform amid power supply concern appeared first on Energy Live News.\n",
-      "source": "Energy Live News",
-      "topic": "power",
-      "published": "2026-12-14T14:00:00.000Z"
-    },
-    {
-      "title": "Oil and gas: offshore environmental legislation",
-      "link": "https://www.gov.uk/guidance/oil-and-gas-offshore-environmental-legislation",
-      "summary": "Environmental regulations and guidance on offshore oil and gas exploration and production offshore gas unloading and storage and offshore carbon dioxide storage activities",
-      "source": "Dept for Energy Security & Net Zero",
-      "topic": "gas",
-      "published": "2026-12-14T12:13:36+00:00"
     },
     {
       "title": "First energy projects connect to Britain's electricity grid following major reforms",
@@ -320,6 +288,38 @@
       "source": "NESO",
       "topic": "power",
       "published": "2026-01-14T12:00:00.000Z"
+    },
+    {
+      "title": "NESO’s 2026 priorities: a more secure, affordable, sustainable energy future",
+      "link": "https://www.neso.energy/news/nesos-2026-priorities-more-secure-affordable-sustainable-energy-future",
+      "summary": "2026 will bring new challenges – but our focus at NESO is unchanged. Building an energy system in Great Britain (GB) that works for people, society and our economy.",
+      "source": "NESO",
+      "topic": "policy",
+      "published": "2026-01-05T12:00:00.000Z"
+    },
+    {
+      "title": "Forget a white Christmas – 2025 could be the greenest ever",
+      "link": "https://www.neso.energy/news/forget-white-christmas-2025-could-be-greenest-ever",
+      "summary": "While many of us will be hoping for snow across Great Britain on Christmas Day to complete the pe",
+      "source": "NESO",
+      "topic": "policy",
+      "published": "2025-12-20T12:00:00.000Z"
+    },
+    {
+      "title": "Energy Explained: How inertia keeps the lights on",
+      "link": "https://www.neso.energy/news/energy-explained-how-inertia-keeps-lights",
+      "summary": "Resisting change isn’t always considered a good thing in life. But in the world of physics, it’s vital.",
+      "source": "NESO",
+      "topic": "policy",
+      "published": "2025-12-18T12:00:00.000Z"
+    },
+    {
+      "title": "Taking an economic lens to our Future Energy Scenarios",
+      "link": "https://www.neso.energy/news/taking-economic-lens-our-future-energy-scenarios",
+      "summary": "Great Britain’s energy system is in the middle of a major energy transformation.",
+      "source": "NESO",
+      "topic": "policy",
+      "published": "2025-12-11T12:00:00.000Z"
     }
   ]
 }

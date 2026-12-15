@@ -1,6 +1,62 @@
 {
-  "updated": "2026-12-15T06:35:21.508Z",
+  "updated": "2026-12-15T12:35:19.145Z",
   "items": [
+    {
+      "title": "Government sets out new clear vision for UK's hydrogen industry",
+      "link": "https://www.gov.uk/government/news/government-sets-out-new-clear-vision-for-uks-hydrogen-industry",
+      "summary": "The new, clear vision for the UK's hydrogen industry is aimed at supporting reindustrialisation, cutting emissions and securing jobs for communities.",
+      "source": "Dept for Energy Security & Net Zero",
+      "topic": "carbon",
+      "published": "2026-12-15T11:14:48+00:00"
+    },
+    {
+      "title": "Norwegian operator reduces power export capacity to UK",
+      "link": "https://www.energylivenews.com/2026/12/15/norwegian-operator-reduces-power-export-capacity-to-uk/",
+      "summary": "Available export capacity has been cut on the subsea cable linking Norway and England to 1,100MW\nThe post Norwegian operator reduces power export capacity to UK appeared first on Energy Live News.\n",
+      "source": "Energy Live News",
+      "topic": "power",
+      "published": "2026-12-15T11:00:00.000Z"
+    },
+    {
+      "title": "UK hydrogen strategy",
+      "link": "https://www.gov.uk/government/collections/uk-hydrogen-strategy",
+      "summary": "Information and updates relating to UK hydrogen strategy.",
+      "source": "Dept for Energy Security & Net Zero",
+      "topic": "renewables",
+      "published": "2026-12-15T10:53:54+00:00"
+    },
+    {
+      "title": "Hydrogen policy update: December 2026",
+      "link": "https://www.gov.uk/government/publications/hydrogen-policy-update-december-2026",
+      "summary": "The government's near-term view for hydrogen, setting out priority end uses.",
+      "source": "Dept for Energy Security & Net Zero",
+      "topic": "renewables",
+      "published": "2026-12-15T10:32:47+00:00"
+    },
+    {
+      "title": "Hydrogen Allocation Round 3: market engagement",
+      "link": "https://www.gov.uk/government/consultations/hydrogen-allocation-round-3-market-engagement",
+      "summary": "We're seeking views on our proposed approach to a potential third Hydrogen Allocation Round (HAR3) to support new low carbon hydrogen production projects.",
+      "source": "Dept for Energy Security & Net Zero",
+      "topic": "renewables",
+      "published": "2026-12-15T10:25:00+00:00"
+    },
+    {
+      "title": "From sewage to shipping fuel: £2.9m boost for green methanol project",
+      "link": "https://www.energylivenews.com/2026/12/15/from-sewage-to-shipping-fuel-2-9m-boost-for-green-methanol-project/",
+      "summary": "Funding will help turn wet waste into a potential low-carbon shipping fuel\nThe post From sewage to shipping fuel: £2.9m boost for green methanol project appeared first on Energy Live News.\n",
+      "source": "Energy Live News",
+      "topic": "policy",
+      "published": "2026-12-15T10:00:00.000Z"
+    },
+    {
+      "title": "EDF served improvement notice after carbon dioxide leak",
+      "link": "https://www.energylivenews.com/2026/12/15/edf-served-improvement-notice-after-carbon-dioxide-leak/",
+      "summary": "The Office for Nuclear Regulation says risk assessment failures meant controls were inadequate\nThe post EDF served improvement notice after carbon dioxide leak appeared first on Energy Live News.\n",
+      "source": "Energy Live News",
+      "topic": "renewables",
+      "published": "2026-12-15T08:00:00.000Z"
+    },
     {
       "title": "Tap water blind spots leave millions at risk as quality tests fail to meet standards",
       "link": "https://www.energylivenews.com/2026/12/14/tap-water-blind-spots-leave-millions-at-risk-as-quality-tests-fail-to-meet-standards/",
@@ -50,14 +106,6 @@
       "published": "2026-12-11T12:00:00.000Z"
     },
     {
-      "title": "Taking part in the UK Emissions Trading Scheme markets",
-      "link": "https://www.gov.uk/government/publications/taking-part-in-the-uk-emissions-trading-scheme-markets",
-      "summary": "This guidance explains the operation of the UK ETS markets and how to take part in auctions and in trading on the secondary market.",
-      "source": "Dept for Energy Security & Net Zero",
-      "topic": "carbon",
-      "published": "2026-12-10T17:15:00+00:00"
-    },
-    {
       "title": "RenewableUK welcomes Government’s Energy Resilience Strategy",
       "link": "https://www.renewableuk.com/news-and-resources/press-releases/renewableuk-welcomes-government-s-energy-resilience-strategy/",
       "summary": "",
@@ -72,22 +120,6 @@
       "source": "RenewableUK",
       "topic": "gas",
       "published": "2026-12-10T12:00:00.000Z"
-    },
-    {
-      "title": "DESNZ monitoring and evaluation framework",
-      "link": "https://www.gov.uk/government/publications/desnz-monitoring-and-evaluation-framework",
-      "summary": "The framework sets out the department's approach to robust and proportionate monitoring and evaluation that informs strategic decisions and delivery.",
-      "source": "Dept for Energy Security & Net Zero",
-      "topic": "policy",
-      "published": "2026-12-10T10:14:25+00:00"
-    },
-    {
-      "title": "Smart Secure Electricity Systems: proposed class exemptions from the requirement to hold a load control licence",
-      "link": "https://www.gov.uk/government/publications/smart-secure-electricity-systems-proposed-class-exemptions-from-the-requirement-to-hold-a-load-control-licence",
-      "summary": "We’re seeking views on proposed class exemptions from the requirement to hold a load control licence in respect of a new load control licensing framework being introduced as part of the SSES programme under the Electrici",
-      "source": "Dept for Energy Security & Net Zero",
-      "topic": "power",
-      "published": "2026-12-10T09:30:14+00:00"
     },
     {
       "title": "New report warns cancelling renewable energy contracts would damage wider British economy and push up household bills by nearly £400 a year",
@@ -288,38 +320,6 @@
       "source": "NESO",
       "topic": "power",
       "published": "2026-01-14T12:00:00.000Z"
-    },
-    {
-      "title": "NESO’s 2026 priorities: a more secure, affordable, sustainable energy future",
-      "link": "https://www.neso.energy/news/nesos-2026-priorities-more-secure-affordable-sustainable-energy-future",
-      "summary": "2026 will bring new challenges – but our focus at NESO is unchanged. Building an energy system in Great Britain (GB) that works for people, society and our economy.",
-      "source": "NESO",
-      "topic": "policy",
-      "published": "2026-01-05T12:00:00.000Z"
-    },
-    {
-      "title": "Forget a white Christmas – 2025 could be the greenest ever",
-      "link": "https://www.neso.energy/news/forget-white-christmas-2025-could-be-greenest-ever",
-      "summary": "While many of us will be hoping for snow across Great Britain on Christmas Day to complete the pe",
-      "source": "NESO",
-      "topic": "policy",
-      "published": "2025-12-20T12:00:00.000Z"
-    },
-    {
-      "title": "Energy Explained: How inertia keeps the lights on",
-      "link": "https://www.neso.energy/news/energy-explained-how-inertia-keeps-lights",
-      "summary": "Resisting change isn’t always considered a good thing in life. But in the world of physics, it’s vital.",
-      "source": "NESO",
-      "topic": "policy",
-      "published": "2025-12-18T12:00:00.000Z"
-    },
-    {
-      "title": "Taking an economic lens to our Future Energy Scenarios",
-      "link": "https://www.neso.energy/news/taking-economic-lens-our-future-energy-scenarios",
-      "summary": "Great Britain’s energy system is in the middle of a major energy transformation.",
-      "source": "NESO",
-      "topic": "policy",
-      "published": "2025-12-11T12:00:00.000Z"
     }
   ]
 }

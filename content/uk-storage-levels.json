@@ -1,68 +1,64 @@
 {
-  "updated": "2026-12-15T16:53:10.392Z",
-  "gasDay": "2026-12-15",
-  "stockGWh": 11667,
+  "updated": "2026-12-16T16:53:10.101Z",
+  "gasDay": "2026-12-16",
+  "stockGWh": 12022,
   "sites": [
     {
       "site": "Stublach",
       "range": "medium",
-      "gasDay": "2026-12-15",
-      "gwh": 3718
+      "gasDay": "2026-12-16",
+      "gwh": 3914
     },
     {
       "site": "Hornsea",
       "range": "medium",
-      "gasDay": "2026-12-15",
-      "gwh": 2452
+      "gasDay": "2026-12-16",
+      "gwh": 2472
     },
     {
       "site": "Holford",
       "range": "medium",
-      "gasDay": "2026-12-15",
-      "gwh": 2093
+      "gasDay": "2026-12-16",
+      "gwh": 2166
     },
     {
       "site": "Aldbrough",
       "range": "medium",
-      "gasDay": "2026-12-15",
-      "gwh": 1914
+      "gasDay": "2026-12-16",
+      "gwh": 1985
     },
     {
       "site": "Hill Top",
       "range": "medium",
-      "gasDay": "2026-12-15",
-      "gwh": 522
+      "gasDay": "2026-12-16",
+      "gwh": 521
     },
     {
       "site": "Hatfield Moor",
       "range": "medium",
-      "gasDay": "2026-12-15",
-      "gwh": 486
+      "gasDay": "2026-12-16",
+      "gwh": 481
     },
     {
       "site": "Humbly Grove",
       "range": "medium",
-      "gasDay": "2026-12-15",
+      "gasDay": "2026-12-16",
       "gwh": 315
     },
     {
       "site": "Holehouse Farm",
       "range": "medium",
-      "gasDay": "2026-12-15",
+      "gasDay": "2026-12-16",
       "gwh": 167
     },
     {
       "site": "Rough",
       "range": "long",
-      "gasDay": "2026-12-15",
+      "gasDay": "2026-12-16",
       "gwh": 0
     }
   ],
   "history": [
-    {
-      "d": "2025-11-10",
-      "gwh": 16997
-    },
     {
       "d": "2025-11-11",
       "gwh": 17073
@@ -1662,6 +1658,10 @@
     {
       "d": "2026-12-15",
       "gwh": 11667
+    },
+    {
+      "d": "2026-12-16",
+      "gwh": 12022
     }
   ],
   "source": "National Gas Transmission (storage stock levels, published on behalf of storage operators)",

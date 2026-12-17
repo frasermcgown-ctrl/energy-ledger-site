@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T04:49:08.284Z",
+  "updated": "2026-12-17T04:49:09.886Z",
   "months": [
     {
       "month": "2025-12",
@@ -171,23 +171,23 @@
       "days": 31,
       "lastDay": "2026-05-31",
       "generationTWh": 2.33,
-      "paymentsGBP": 130348702,
+      "paymentsGBP": 130112499,
       "byTechnology": {
         "Offshore Wind": {
           "generationTWh": 1.63,
-          "paymentsGBP": 98335997
+          "paymentsGBP": 98336174
         },
         "Biomass Conversion": {
           "generationTWh": 0.38,
-          "paymentsGBP": 29085919
+          "paymentsGBP": 28849512
         },
         "Solar PV": {
           "generationTWh": 0.15,
-          "paymentsGBP": -4286454
+          "paymentsGBP": -4286428
         },
         "Onshore Wind": {
           "generationTWh": 0.11,
-          "paymentsGBP": 1937495
+          "paymentsGBP": 1937499
         },
         "Dedicated Biomass": {
           "generationTWh": 0.04,
@@ -195,7 +195,7 @@
         },
         "Energy from Waste": {
           "generationTWh": 0.01,
-          "paymentsGBP": 625441
+          "paymentsGBP": 625438
         }
       }
     },
@@ -270,27 +270,27 @@
       "days": 31,
       "lastDay": "2026-08-31",
       "generationTWh": 2.32,
-      "paymentsGBP": 97730452,
+      "paymentsGBP": 97725520,
       "byTechnology": {
         "Offshore Wind": {
           "generationTWh": 1.35,
-          "paymentsGBP": 47883976
+          "paymentsGBP": 47883572
         },
         "Biomass Conversion": {
           "generationTWh": 0.54,
-          "paymentsGBP": 40282370
+          "paymentsGBP": 40282148
         },
         "Solar PV": {
           "generationTWh": 0.18,
-          "paymentsGBP": -6741376
+          "paymentsGBP": -6741723
         },
         "Dedicated Biomass": {
           "generationTWh": 0.15,
-          "paymentsGBP": 16485062
+          "paymentsGBP": 16484846
         },
         "Onshore Wind": {
           "generationTWh": 0.09,
-          "paymentsGBP": -229638
+          "paymentsGBP": -233380
         },
         "Energy from Waste": {
           "generationTWh": 0,
@@ -336,27 +336,27 @@
       "days": 31,
       "lastDay": "2026-10-31",
       "generationTWh": 3.41,
-      "paymentsGBP": 106382763,
+      "paymentsGBP": 106376864,
       "byTechnology": {
         "Offshore Wind": {
           "generationTWh": 2.36,
-          "paymentsGBP": 79428288
+          "paymentsGBP": 79427564
         },
         "Biomass Conversion": {
           "generationTWh": 0.62,
-          "paymentsGBP": 21580835
+          "paymentsGBP": 21580484
         },
         "Dedicated Biomass": {
           "generationTWh": 0.18,
-          "paymentsGBP": 12146418
+          "paymentsGBP": 12146237
         },
         "Onshore Wind": {
           "generationTWh": 0.15,
-          "paymentsGBP": -964878
+          "paymentsGBP": -969490
         },
         "Solar PV": {
           "generationTWh": 0.1,
-          "paymentsGBP": -5809653
+          "paymentsGBP": -5809683
         },
         "Energy from Waste": {
           "generationTWh": 0,
@@ -368,28 +368,28 @@
       "month": "2026-11",
       "days": 30,
       "lastDay": "2026-11-30",
-      "generationTWh": 2.86,
-      "paymentsGBP": -48276631,
+      "generationTWh": 2.87,
+      "paymentsGBP": -48127158,
       "byTechnology": {
         "Offshore Wind": {
-          "generationTWh": 1.94,
-          "paymentsGBP": -67547881
+          "generationTWh": 1.93,
+          "paymentsGBP": -67479656
         },
         "Biomass Conversion": {
           "generationTWh": 0.66,
-          "paymentsGBP": 22691373
+          "paymentsGBP": 22855128
         },
         "Dedicated Biomass": {
           "generationTWh": 0.14,
-          "paymentsGBP": 9469530
+          "paymentsGBP": 9432099
         },
         "Onshore Wind": {
           "generationTWh": 0.09,
-          "paymentsGBP": -7357871
+          "paymentsGBP": -7388297
         },
         "Solar PV": {
           "generationTWh": 0.04,
-          "paymentsGBP": -5531783
+          "paymentsGBP": -5546432
         },
         "Energy from Waste": {
           "generationTWh": 0,
@@ -399,30 +399,30 @@
     },
     {
       "month": "2026-12",
-      "days": 6,
-      "lastDay": "2026-12-06",
-      "generationTWh": 0.48,
-      "paymentsGBP": -14641659,
+      "days": 7,
+      "lastDay": "2026-12-07",
+      "generationTWh": 0.55,
+      "paymentsGBP": -19060415,
       "byTechnology": {
         "Offshore Wind": {
-          "generationTWh": 0.31,
-          "paymentsGBP": -17243016
+          "generationTWh": 0.35,
+          "paymentsGBP": -22047341
         },
         "Biomass Conversion": {
-          "generationTWh": 0.12,
-          "paymentsGBP": 4117766
+          "generationTWh": 0.14,
+          "paymentsGBP": 4903060
         },
         "Onshore Wind": {
-          "generationTWh": 0.02,
-          "paymentsGBP": -2534240
+          "generationTWh": 0.03,
+          "paymentsGBP": -3117862
         },
         "Dedicated Biomass": {
-          "generationTWh": 0.02,
-          "paymentsGBP": 1540132
+          "generationTWh": 0.03,
+          "paymentsGBP": 1840976
         },
         "Solar PV": {
           "generationTWh": 0,
-          "paymentsGBP": -522301
+          "paymentsGBP": -639249
         },
         "Energy from Waste": {
           "generationTWh": 0,
@@ -431,7 +431,7 @@
       }
     }
   ],
-  "dataTo": "2026-12-06",
+  "dataTo": "2026-12-07",
   "units": {
     "generation": "TWh",
     "payments": "£ (nominal)"

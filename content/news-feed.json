@@ -1,6 +1,94 @@
 {
-  "updated": "2026-12-17T06:35:22.811Z",
+  "updated": "2026-12-17T12:35:21.169Z",
   "items": [
+    {
+      "title": "Oil and gas: EEMS database",
+      "link": "https://www.gov.uk/guidance/oil-and-gas-eems-database",
+      "summary": "Access the Environmental and Emissions Monitoring System database to get data on oil rigs and other offshore installations around the UK.",
+      "source": "Dept for Energy Security & Net Zero",
+      "topic": "carbon",
+      "published": "2026-12-17T12:32:49+00:00"
+    },
+    {
+      "title": "Future market arrangements for gas supply and power generation",
+      "link": "https://www.gov.uk/government/publications/future-market-arrangements-for-gas-supply-and-power-generation",
+      "summary": "Problems with current market arrangements for gas supply and power generation and the government's plans on how it will make changes.",
+      "source": "Dept for Energy Security & Net Zero",
+      "topic": "gas",
+      "published": "2026-12-17T12:21:31+00:00"
+    },
+    {
+      "title": "Ørsted wins UK tender to continue 1.5-GW Morgan offshore wind project",
+      "link": "https://renewablesnow.com/news/rsted-wins-uk-tender-to-continue-1-5-gw-morgan-offshore-wind-project-1306956?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-source/",
+      "summary": "",
+      "source": "Renewables Now",
+      "topic": "renewables",
+      "published": "2026-12-17T12:12:13.000Z"
+    },
+    {
+      "title": "Energy Trends and Prices statistical release: 17 December 2026",
+      "link": "https://www.gov.uk/government/statistics/energy-trends-and-prices-statistical-release-17-december-2026",
+      "summary": "The latest provisional monthly energy production, trade, electricity generation, consumption and prices statistics produced by the Department for Energy Security and Net Zero.",
+      "source": "Dept for Energy Security & Net Zero",
+      "topic": "carbon",
+      "published": "2026-12-17T11:22:20+00:00"
+    },
+    {
+      "title": "Electricity transmission costs set to almost double in two years",
+      "link": "https://www.energylivenews.com/2026/12/17/electricity-transmission-costs-set-to-almost-double-in-two-years/",
+      "summary": "NESO forecasts revenue recovered from electricity demand users will rise by 30.4% to £8.32bn in 2027/28 as businesses face mounting network charges\nThe post Electricity transmission costs set to almost double in two year",
+      "source": "Energy Live News",
+      "topic": "power",
+      "published": "2026-12-17T10:00:00.000Z"
+    },
+    {
+      "title": "Annual domestic energy bills",
+      "link": "https://www.gov.uk/government/statistical-data-sets/annual-domestic-energy-price-statistics",
+      "summary": "Annual estimates of gas and electricity bills, along with statistics on household expenditure on fuel.",
+      "source": "Dept for Energy Security & Net Zero",
+      "topic": "gas",
+      "published": "2026-12-17T09:30:17+00:00"
+    },
+    {
+      "title": "Quarterly domestic energy switching statistics",
+      "link": "https://www.gov.uk/government/statistical-data-sets/quarterly-domestic-energy-switching-statistics",
+      "summary": "Quarterly and annual estimates of the total number of switches by electricity and gas customers.",
+      "source": "Dept for Energy Security & Net Zero",
+      "topic": "gas",
+      "published": "2026-12-17T09:30:17+00:00"
+    },
+    {
+      "title": "Prices of fuels purchased by major power producers",
+      "link": "https://www.gov.uk/government/statistical-data-sets/prices-of-fuels-purchased-by-major-power-producers",
+      "summary": "Quarterly and annual prices of fuels purchased by power generators.",
+      "source": "Dept for Energy Security & Net Zero",
+      "topic": "power",
+      "published": "2026-12-17T09:30:17+00:00"
+    },
+    {
+      "title": "Gas and electricity prices in the non-domestic sector",
+      "link": "https://www.gov.uk/government/statistical-data-sets/gas-and-electricity-prices-in-the-non-domestic-sector",
+      "summary": "Quarterly and annual gas and electricity prices for the non-domestic sector, including and excluding the Climate Change Levy (CCL), split into consumption size bands.",
+      "source": "Dept for Energy Security & Net Zero",
+      "topic": "gas",
+      "published": "2026-12-17T09:30:17+00:00"
+    },
+    {
+      "title": "Offshore windfarm delivers power to UK grid for first time",
+      "link": "https://www.energylivenews.com/2026/12/17/offshore-windfarm-delivers-power-to-uk-grid-for-first-time/",
+      "summary": "The milestone comes as construction continues with a goal of 1.4GW capacity \nThe post Offshore windfarm delivers power to UK grid for first time appeared first on Energy Live News.\n",
+      "source": "Energy Live News",
+      "topic": "renewables",
+      "published": "2026-12-17T09:00:00.000Z"
+    },
+    {
+      "title": "Distribution System Operators generate £711m in benefits for bill payers",
+      "link": "https://www.energylivenews.com/2026/12/17/distribution-system-operators-generate-711m-in-benefits-for-bill-payers/",
+      "summary": "Benefits stretched across energy bills, carbon emissions and renewable energy connections \nThe post Distribution System Operators generate £711m in benefits for bill payers appeared first on Energy Live News.\n",
+      "source": "Energy Live News",
+      "topic": "carbon",
+      "published": "2026-12-17T08:00:00.000Z"
+    },
     {
       "title": "Civil Nuclear Constabulary hunts for cyber security specialists",
       "link": "https://www.energylivenews.com/2026/12/16/civil-nuclear-constabulary-hunts-for-cyber-security-specialists/",
@@ -18,68 +106,12 @@
       "published": "2026-12-16T16:00:00.000Z"
     },
     {
-      "title": "UK Emissions Trading Scheme (UK ETS): reports and scheme reviews",
-      "link": "https://www.gov.uk/government/collections/uk-emissions-trading-scheme-uk-ets-reports-and-scheme-reviews",
-      "summary": "Scheme or compliance data and other reporting by the UK ETS Authority.",
-      "source": "Dept for Energy Security & Net Zero",
-      "topic": "carbon",
-      "published": "2026-12-16T15:51:41+00:00"
-    },
-    {
-      "title": "UK Emissions Trading Scheme and Carbon Price Support: apply for compensation",
-      "link": "https://www.gov.uk/government/publications/uk-emissions-trading-scheme-and-carbon-price-support-apply-for-compensation",
-      "summary": "How to apply for compensation for the indirect costs of the UK Emissions Trading Scheme (UK ETS) and the Carbon Price Support (CPS) mechanism.",
-      "source": "Dept for Energy Security & Net Zero",
-      "topic": "carbon",
-      "published": "2026-12-16T15:27:46+00:00"
-    },
-    {
       "title": "Flagship Energy’s Mike Stafford Energy markets Update – 16th December",
       "link": "https://www.energylivenews.com/2026/12/16/flagship-energys-mike-stafford-energy-markets-update-12th-december/",
       "summary": "Mike Stafford, Senior Risk Trader at Flagship Energy provides a market update\nThe post Flagship Energy’s Mike Stafford Energy markets Update – 16th December appeared first on Energy Live News.\n",
       "source": "Energy Live News",
       "topic": "policy",
       "published": "2026-12-16T15:00:00.000Z"
-    },
-    {
-      "title": "Carbon allowances under scrutiny as experts question investment rules",
-      "link": "https://www.energylivenews.com/2026/12/16/carbon-allowances-under-scrutiny-as-experts-question-investment-rules/",
-      "summary": "New analysis questions whether linking free CO₂ allowances to cleaner production will deliver additional investment\nThe post Carbon allowances under scrutiny as experts question investment rules appeared first on Energy ",
-      "source": "Energy Live News",
-      "topic": "carbon",
-      "published": "2026-12-16T13:00:00.000Z"
-    },
-    {
-      "title": "Super-fast EV chargers hit the streets in UK first",
-      "link": "https://www.energylivenews.com/2026/12/16/super-fast-ev-chargers-hit-the-streets-in-uk-first/",
-      "summary": "The technology can charge a car from 10% to 70% in just five minutes \nThe post Super-fast EV chargers hit the streets in UK first appeared first on Energy Live News.\n",
-      "source": "Energy Live News",
-      "topic": "policy",
-      "published": "2026-12-16T11:00:00.000Z"
-    },
-    {
-      "title": "Former mayor warns against giving developing powers over water companies",
-      "link": "https://www.energylivenews.com/2026/12/16/former-mayor-warns-against-giving-developing-powers-over-water-companies/",
-      "summary": "Current mayors say proposals of regional water councils will set them up to fail \nThe post Former mayor warns against giving developing powers over water companies appeared first on Energy Live News.\n",
-      "source": "Energy Live News",
-      "topic": "power",
-      "published": "2026-12-16T10:00:00.000Z"
-    },
-    {
-      "title": "Energy sector creates 1.3 million new jobs in global hiring boom",
-      "link": "https://www.energylivenews.com/2026/12/16/energy-sector-creates-1-3-million-new-jobs-in-global-hiring-boom/",
-      "summary": "The global energy workforce reached 78.2 million in 2025, with electricity-related employment growing three times faster than the sector average\nThe post Energy sector creates 1.3 million new jobs in global hiring boom a",
-      "source": "Energy Live News",
-      "topic": "power",
-      "published": "2026-12-16T09:00:00.000Z"
-    },
-    {
-      "title": "Labour proposes third Hydrogen Allocation Round in fresh outlook",
-      "link": "https://www.energylivenews.com/2026/12/16/labour-proposes-third-hydrogen-allocation-round-in-outlook/",
-      "summary": "The government has set out a new approach to hydrogen saying it will help cut emissions \nThe post Labour proposes third Hydrogen Allocation Round in fresh outlook appeared first on Energy Live News.\n",
-      "source": "Energy Live News",
-      "topic": "carbon",
-      "published": "2026-12-16T08:00:00.000Z"
     },
     {
       "title": "First energy projects connect to Britain's electricity grid following major reforms",
@@ -288,38 +320,6 @@
       "source": "NESO",
       "topic": "power",
       "published": "2026-04-14T12:00:00.000Z"
-    },
-    {
-      "title": "Strategic Energy Planning changes: a first for Great Britain",
-      "link": "https://www.neso.energy/news/strategic-energy-planning-changes-first-great-britain",
-      "summary": "Great Britain’s energy system is going through its biggest transformation in a century. The UK Government wants clean power for GB by 2030, and net zero carbon emissions by 2050.",
-      "source": "NESO",
-      "topic": "carbon",
-      "published": "2026-02-13T12:00:00.000Z"
-    },
-    {
-      "title": "Britain's Energy Explained: 2025 Review",
-      "link": "https://www.neso.energy/news/britains-energy-explained-2025-review",
-      "summary": "In 2025, Great Britain achieved some major milestones on our journey to ensuring a secure, affordable and clean energy system. Take a look back at where our electricity came from in 2025 and some of the notable events th",
-      "source": "NESO",
-      "topic": "power",
-      "published": "2026-01-14T12:00:00.000Z"
-    },
-    {
-      "title": "NESO’s 2026 priorities: a more secure, affordable, sustainable energy future",
-      "link": "https://www.neso.energy/news/nesos-2026-priorities-more-secure-affordable-sustainable-energy-future",
-      "summary": "2026 will bring new challenges – but our focus at NESO is unchanged. Building an energy system in Great Britain (GB) that works for people, society and our economy.",
-      "source": "NESO",
-      "topic": "policy",
-      "published": "2026-01-05T12:00:00.000Z"
-    },
-    {
-      "title": "Forget a white Christmas – 2025 could be the greenest ever",
-      "link": "https://www.neso.energy/news/forget-white-christmas-2025-could-be-greenest-ever",
-      "summary": "While many of us will be hoping for snow across Great Britain on Christmas Day to complete the pe",
-      "source": "NESO",
-      "topic": "policy",
-      "published": "2025-12-20T12:00:00.000Z"
     }
   ]
 }

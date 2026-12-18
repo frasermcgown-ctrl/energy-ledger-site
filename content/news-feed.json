@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-18T12:36:06.501Z",
+  "updated": "2026-12-18T18:35:20.257Z",
   "items": [
+    {
+      "title": "Octopus buys US solar farms amid £1.5bn investment plans",
+      "link": "https://www.energylivenews.com/2026/12/18/octopus-buys-us-solar-farms-amid-1-5bn-investment-plans/",
+      "summary": "The sites are expected to produce enough clean power for more than 40,000 American homes per year\nThe post Octopus buys US solar farms amid £1.5bn investment plans appeared first on Energy Live News.\n",
+      "source": "Energy Live News",
+      "topic": "renewables",
+      "published": "2026-12-18T14:00:00.000Z"
+    },
     {
       "title": "Open letter on Connections Reform Gate 2 Phase 2 reset",
       "link": "https://www.gov.uk/government/publications/open-letter-on-connections-reform-gate-2-phase-2-reset",
@@ -8,6 +16,14 @@
       "source": "Dept for Energy Security & Net Zero",
       "topic": "power",
       "published": "2026-12-18T12:00:03+00:00"
+    },
+    {
+      "title": "RenewableUK warns grid connection delays mean billpayers miss out on cheaper power",
+      "link": "https://www.renewableuk.com/news-and-resources/press-releases/renewableuk-warns-grid-connection-delays-mean-billpayers-miss-out-on-cheaper-power/",
+      "summary": "",
+      "source": "RenewableUK",
+      "topic": "renewables",
+      "published": "2026-12-18T12:00:00.000Z"
     },
     {
       "title": "Carbon Capture, Usage, and Storage decommissioning fund guidance",
@@ -42,22 +58,6 @@
       "published": "2026-12-18T03:00:00.000Z"
     },
     {
-      "title": "Burnham scraps funding for carbon capture and storage clusters",
-      "link": "https://www.energylivenews.com/2026/12/17/burnham-scraps-funding-for-carbon-capture-and-storage-clusters/",
-      "summary": "The Prime Minister says the change will help fund his council house commitments \nThe post Burnham scraps funding for carbon capture and storage clusters appeared first on Energy Live News.\n",
-      "source": "Energy Live News",
-      "topic": "carbon",
-      "published": "2026-12-17T14:30:00.000Z"
-    },
-    {
-      "title": "Uniper powers up 21.3-MWp solar farm in England",
-      "link": "https://renewablesnow.com/news/uniper-powers-up-21-3-mwp-solar-farm-in-england-1306980?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-source/",
-      "summary": "",
-      "source": "Renewables Now",
-      "topic": "renewables",
-      "published": "2026-12-17T14:11:59.000Z"
-    },
-    {
       "title": "Importing ‘relevant’ nuclear materials into the UK: licensing requirements",
       "link": "https://www.gov.uk/guidance/importing-relevant-nuclear-materials-from-the-eu-licensing-requirements",
       "summary": "What businesses need to do to import ‘relevant’ nuclear materials into the UK.",
@@ -72,14 +72,6 @@
       "source": "Renewables Now",
       "topic": "renewables",
       "published": "2026-12-17T13:59:14.000Z"
-    },
-    {
-      "title": "Oil and gas: offshore environmental legislation",
-      "link": "https://www.gov.uk/guidance/oil-and-gas-offshore-environmental-legislation",
-      "summary": "Environmental regulations and guidance on offshore oil and gas exploration and production offshore gas unloading and storage and offshore carbon dioxide storage activities",
-      "source": "Dept for Energy Security & Net Zero",
-      "topic": "gas",
-      "published": "2026-12-17T13:56:50+00:00"
     },
     {
       "title": "Ørsted wins UK tender to continue 1.5-GW Morgan offshore wind project",
@@ -192,14 +184,6 @@
       "source": "RenewableUK",
       "topic": "renewables",
       "published": "2026-11-24T12:00:00.000Z"
-    },
-    {
-      "title": "RenewableUK welcomes First Secretary’s focus on affordable electricity",
-      "link": "https://www.renewableuk.com/news-and-resources/press-releases/renewableuk-welcomes-first-secretary-s-focus-on-affordable-electricity/",
-      "summary": "",
-      "source": "RenewableUK",
-      "topic": "renewables",
-      "published": "2026-11-23T12:00:00.000Z"
     },
     {
       "title": "New 'circuit breaker' strategy launched to help households get out of energy debt",
@@ -320,6 +304,22 @@
       "source": "NESO",
       "topic": "policy",
       "published": "2026-01-05T12:00:00.000Z"
+    },
+    {
+      "title": "Forget a white Christmas – 2025 could be the greenest ever",
+      "link": "https://www.neso.energy/news/forget-white-christmas-2025-could-be-greenest-ever",
+      "summary": "While many of us will be hoping for snow across Great Britain on Christmas Day to complete the pe",
+      "source": "NESO",
+      "topic": "policy",
+      "published": "2025-12-20T12:00:00.000Z"
+    },
+    {
+      "title": "Energy Explained: How inertia keeps the lights on",
+      "link": "https://www.neso.energy/news/energy-explained-how-inertia-keeps-lights",
+      "summary": "Resisting change isn’t always considered a good thing in life. But in the world of physics, it’s vital.",
+      "source": "NESO",
+      "topic": "policy",
+      "published": "2025-12-18T12:00:00.000Z"
     }
   ]
 }

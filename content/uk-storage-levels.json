@@ -1,68 +1,64 @@
 {
-  "updated": "2026-12-18T16:53:12.254Z",
-  "gasDay": "2026-12-18",
-  "stockGWh": 12190,
+  "updated": "2026-12-19T16:53:10.125Z",
+  "gasDay": "2026-12-19",
+  "stockGWh": 12283,
   "sites": [
     {
       "site": "Stublach",
       "range": "medium",
-      "gasDay": "2026-12-18",
-      "gwh": 4091
+      "gasDay": "2026-12-19",
+      "gwh": 4137
     },
     {
       "site": "Hornsea",
       "range": "medium",
-      "gasDay": "2026-12-18",
-      "gwh": 2510
+      "gasDay": "2026-12-19",
+      "gwh": 2533
     },
     {
       "site": "Holford",
       "range": "medium",
-      "gasDay": "2026-12-18",
+      "gasDay": "2026-12-19",
       "gwh": 2166
     },
     {
       "site": "Aldbrough",
       "range": "medium",
-      "gasDay": "2026-12-18",
-      "gwh": 1959
+      "gasDay": "2026-12-19",
+      "gwh": 1983
     },
     {
       "site": "Hill Top",
       "range": "medium",
-      "gasDay": "2026-12-18",
+      "gasDay": "2026-12-19",
       "gwh": 510
     },
     {
       "site": "Hatfield Moor",
       "range": "medium",
-      "gasDay": "2026-12-18",
+      "gasDay": "2026-12-19",
       "gwh": 472
     },
     {
       "site": "Humbly Grove",
       "range": "medium",
-      "gasDay": "2026-12-18",
+      "gasDay": "2026-12-19",
       "gwh": 315
     },
     {
       "site": "Holehouse Farm",
       "range": "medium",
-      "gasDay": "2026-12-18",
+      "gasDay": "2026-12-19",
       "gwh": 167
     },
     {
       "site": "Rough",
       "range": "long",
-      "gasDay": "2026-12-18",
+      "gasDay": "2026-12-19",
       "gwh": 0
     }
   ],
   "history": [
-    {
-      "d": "2025-11-13",
-      "gwh": 17284
-    },
     {
       "d": "2025-11-14",
       "gwh": 17309
@@ -1662,6 +1658,10 @@
     {
       "d": "2026-12-18",
       "gwh": 12190
+    },
+    {
+      "d": "2026-12-19",
+      "gwh": 12283
     }
   ],
   "source": "National Gas Transmission (storage stock levels, published on behalf of storage operators)",

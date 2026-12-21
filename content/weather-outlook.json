@@ -1,6 +1,195 @@
 {
   "weeks": [
     {
+      "week_commencing": "2026-12-21",
+      "issued": "2026-12-21",
+      "headline": "Wind picks up sharply midweek. Elexon's forecast has transmission-connected wind at 8.6 GW on Tuesday evening and above 20 GW on Wednesday, ahead of an exceptionally mild and often windy Christmas. Day-ahead prices are likely to soften from Wednesday, helped by low holiday demand.",
+      "summary": "Monday morning and Tuesday evening are the lighter spells. Christmas looks mild, breezy and well supplied by wind.",
+      "review": "",
+      "days": [
+        {
+          "day": "Mon 21",
+          "offshore": "Moderate",
+          "offshore_note": "Wick 9–17, Skegness 5–17 mph; Elexon 7–13 GW (all wind)",
+          "onshore": "Moderate",
+          "onshore_note": "Aberystwyth 14–26, Wick 9–17 mph",
+          "solar": "Low",
+          "solar_note": "Rain",
+          "temperature": "Highs 5–10°C, lows 3–7°C",
+          "outlook": "Wet, icy in the north early; wind builds later"
+        },
+        {
+          "day": "Tue 22",
+          "offshore": "Moderate",
+          "offshore_note": "Wick 10–13, Skegness 8–11 mph; Elexon 9–13 GW",
+          "onshore": "Moderate",
+          "onshore_note": "Aberystwyth 11–24, Wick 10–13 mph",
+          "solar": "Moderate",
+          "solar_note": "Bright",
+          "temperature": "Highs 6–9°C, lows 3–7°C",
+          "outlook": "Evening dip in wind"
+        },
+        {
+          "day": "Wed 23",
+          "offshore": "Strong",
+          "offshore_note": "Wick 13–19, Skegness 8–18 mph; Elexon 13–21 GW",
+          "onshore": "Strong",
+          "onshore_note": "Aberystwyth 18–25, Wick 13–19 mph",
+          "solar": "Moderate",
+          "solar_note": "Sunny spells in places",
+          "temperature": "Highs 9–12°C, lows 6–11°C",
+          "outlook": "Windy and much milder"
+        },
+        {
+          "day": "Thu 24",
+          "offshore": "Strong",
+          "offshore_note": "Strong winds on coasts; site gusts 27–31 mph",
+          "onshore": "Strong",
+          "onshore_note": "Strong winds on hills; gusts 31–36 mph",
+          "solar": "Low",
+          "solar_note": "Cloud",
+          "temperature": "Highs 12–13°C, lows 6–12°C",
+          "outlook": "Exceptionally mild, rain at times"
+        },
+        {
+          "day": "Fri 25",
+          "offshore": "Moderate",
+          "offshore_note": "Wick 13–16 mph; gusts 28–31 mph",
+          "onshore": "Moderate",
+          "onshore_note": "Gusts 31–36 mph; stronger on hills",
+          "solar": "Low",
+          "solar_note": "Cloud",
+          "temperature": "Highs 8–15°C, lows 4–8°C",
+          "outlook": "Mild south, cooler north; breezy"
+        },
+        {
+          "day": "Sat 26",
+          "offshore": "Moderate",
+          "offshore_note": "Wick 15–18 mph; gusts 32–33 mph",
+          "onshore": "Strong",
+          "onshore_note": "Gusts to 44 mph at Aberystwyth",
+          "solar": "Low",
+          "solar_note": "Cloud",
+          "temperature": "Highs 6–9°C, lows 5–7°C",
+          "outlook": "Changeable and windy (lower confidence)"
+        },
+        {
+          "day": "Sun 27",
+          "offshore": "Moderate",
+          "offshore_note": "Wick 14–19 mph; gusts 27–34 mph",
+          "onshore": "Moderate",
+          "onshore_note": "Wick 14–19 mph; gusts 34–37 mph",
+          "solar": "Moderate",
+          "solar_note": "Sunny spells",
+          "temperature": "Highs 9–10°C, lows 6–8°C",
+          "outlook": "Breezy, showery north (lower confidence)"
+        }
+      ],
+      "table_note": "Site winds are Met Office coastal or low-level forecasts, a guide only to turbine hub height. Elexon figures are for all transmission-connected wind (offshore and onshore) and run to Wednesday evening. Ratings from Thursday rest on gusts and the wider Met Office outlook, with limited site wind speeds, and confidence falls from Friday.",
+      "buyers": [
+        {
+          "label": "High-wind periods",
+          "text": "Wednesday and Christmas Eve are likely to see softer day-ahead prices. Very low or negative half-hours are possible overnight and over the holiday, as is curtailment if Scottish transmission limits bind."
+        },
+        {
+          "label": "Low-wind risk",
+          "text": "Wind is forecast as low as 7.4 GW early on Monday and 8.6 GW on Tuesday evening. That leaves more work for gas, so evening peaks on those days are likely to be firmer than later in the week. We see no sign of a multi-day lull."
+        },
+        {
+          "label": "Demand",
+          "text": "Very mild weather and the holidays should both reduce it."
+        },
+        {
+          "label": "Storm cut-out",
+          "text": "Gusts at the sites checked peak at 44 mph, under the roughly 55 mph at which cut-outs become a concern. Exposed offshore and hill sites may see more."
+        },
+        {
+          "label": "For buyers",
+          "text": "Day-ahead indexed and flexible contracts are likely to see more benefit than in a still, cold spell, though gas and wider fuel markets still set much of the price."
+        }
+      ],
+      "areas": [
+        {
+          "title": "Offshore wind (North Sea and Irish Sea)",
+          "text": "Wick, our guide for Beatrice and Moray East, has 13 to 19 mph on Wednesday, 15 to 18 mph on Saturday and 14 to 19 mph on Sunday. Skegness, standing in for Hornsea, Dogger Bank and the East Anglian zone, is lighter, at 8 to 18 mph on Wednesday with gusts to 28 mph. Monday's shipping forecast gives Forth force 3 to 6, and the Irish Sea force 3 to 5, increasing to 5 to 7."
+        },
+        {
+          "title": "Scotland onshore wind and hydro",
+          "text": "Wick has 9 to 19 mph on the days with wind speeds available (not Thursday), and gusts of 26 to 34 mph through the week. Rain and showers should be most frequent in the north and north-west, which is likely to help hydro inflows."
+        },
+        {
+          "title": "Wales and northern England",
+          "text": "Aberystwyth, a west coast guide for Mid Wales, is the windiest site we checked, with 18 to 25 mph on Wednesday and gusts to 44 mph on Saturday. A yellow ice warning covers parts of northern England and Scotland until 12:00 on Monday."
+        },
+        {
+          "title": "Solar (south and east England)",
+          "text": "Cambridge points to weak output on Monday, with heavy rain, and from Thursday to Saturday under cloud. Tuesday looks the brightest day. Midwinter solar is modest in any case."
+        }
+      ],
+      "watch": [
+        {
+          "when": "Tue 22 Dec",
+          "text": "The evening wind low, about 8.6 GW around 19:00."
+        },
+        {
+          "when": "Wed 23 Dec",
+          "text": "The climb to more than 20 GW from about 07:00, and any Scottish constraint actions."
+        },
+        {
+          "when": "24-25 Dec",
+          "text": "Mild, windy, low-demand conditions."
+        },
+        {
+          "when": "26-27 Dec",
+          "text": "The track of low pressure passing near or north of Scotland. Confidence is lower this far ahead."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Met Office forecast for Wick",
+          "url": "https://weather.metoffice.gov.uk/forecast/gfmu3ws34"
+        },
+        {
+          "label": "Met Office forecast for Skegness Central Beach",
+          "url": "https://weather.metoffice.gov.uk/forecast/u12q244hy?new-design=true"
+        },
+        {
+          "label": "Met Office forecast for Aberystwyth",
+          "url": "https://weather.metoffice.gov.uk/forecast/gcm44yzbt"
+        },
+        {
+          "label": "Met Office forecast for Cambridge",
+          "url": "https://weather.metoffice.gov.uk/forecast/u1214b469"
+        },
+        {
+          "label": "Met Office shipping forecast",
+          "url": "https://weather.metoffice.gov.uk/specialist-forecasts/coast-and-sea/shipping-forecast"
+        },
+        {
+          "label": "Met Office UK forecast",
+          "url": "https://weather.metoffice.gov.uk/forecast/uk"
+        },
+        {
+          "label": "Met Office long range forecast",
+          "url": "https://weather.metoffice.gov.uk/long-range-forecast"
+        },
+        {
+          "label": "Met Office UK weather warnings",
+          "url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings"
+        },
+        {
+          "label": "Elexon national wind generation forecast (published 04:30, 21 December)",
+          "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/WINDFOR?format=json"
+        },
+        {
+          "label": "Elexon peak wind generation forecast",
+          "url": "https://data.elexon.co.uk/bmrs/api/v1/forecast/generation/wind/peak?format=json"
+        }
+      ],
+      "caveats": "Out-of-date forecast pages were not used: Dunbar, Bridlington, Lowestoft and Llandrindod Wells (14 December) and Barrow-in-Furness (20 December). Replacement pages for Berwick-upon-Tweed, North Berwick, Scarborough and Cromer were also out of date. The warnings page carried a notice that it may be out of date.",
+      "substack_url": ""
+    },
+    {
       "week_commencing": "2026-12-14",
       "issued": "2026-12-14",
       "headline": "Wind output starts the week high, with Elexon forecasting up to 19.6 GW on Monday and 18.5 GW on Tuesday. Local winds are patchier on Wednesday before low pressure approaches from the west on Thursday, pointing to a wet and windy end to the working week. The forecasts show no multi-day calm spell, though confidence falls sharply after Thursday.",

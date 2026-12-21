@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-21T00:35:21.333Z",
+  "updated": "2026-12-21T06:35:21.022Z",
   "items": [
+    {
+      "title": "Egg Power takes hold of 49-MW shovel-ready PV project in UK",
+      "link": "https://renewablesnow.com/news/egg-power-takes-hold-of-49-mw-shovel-ready-pv-project-in-uk-1307100?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-source/",
+      "summary": "",
+      "source": "Renewables Now",
+      "topic": "power",
+      "published": "2026-12-21T05:56:10.000Z"
+    },
     {
       "title": "Octopus buys US solar farms amid £1.5bn investment plans",
       "link": "https://www.energylivenews.com/2026/12/18/octopus-buys-us-solar-farms-amid-1-5bn-investment-plans/",
@@ -312,14 +320,6 @@
       "source": "NESO",
       "topic": "policy",
       "published": "2025-12-20T12:00:00.000Z"
-    },
-    {
-      "title": "Energy Explained: How inertia keeps the lights on",
-      "link": "https://www.neso.energy/news/energy-explained-how-inertia-keeps-lights",
-      "summary": "Resisting change isn’t always considered a good thing in life. But in the world of physics, it’s vital.",
-      "source": "NESO",
-      "topic": "policy",
-      "published": "2025-12-18T12:00:00.000Z"
     }
   ]
 }

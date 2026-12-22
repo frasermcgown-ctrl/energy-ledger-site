@@ -1,6 +1,70 @@
 {
-  "updated": "2026-12-22T12:35:22.275Z",
+  "updated": "2026-12-22T18:35:20.881Z",
   "items": [
+    {
+      "title": "UK ETS allocation table for operators of installations",
+      "link": "https://www.gov.uk/government/publications/uk-ets-allocation-table-for-operators-of-installations",
+      "summary": "These tables contain a list of each installation’s free allocation for the 2021 to 2026 allocation period, and the 2027 year of the 2027 to 2030 allocation period.",
+      "source": "Dept for Energy Security & Net Zero",
+      "topic": "carbon",
+      "published": "2026-12-22T17:15:00+00:00"
+    },
+    {
+      "title": "UK Emissions Trading Scheme (UK ETS): technical guidance and tools",
+      "link": "https://www.gov.uk/government/collections/uk-emissions-trading-scheme-uk-ets-technical-guidance-and-tools",
+      "summary": "Technical guidance, emission factors, and reporting templates to help installations and aircraft operators understand and comply with their obligations under the scheme.",
+      "source": "Dept for Energy Security & Net Zero",
+      "topic": "carbon",
+      "published": "2026-12-22T17:15:00+00:00"
+    },
+    {
+      "title": "UK ETS: Activity level report template",
+      "link": "https://www.gov.uk/government/publications/uk-ets-activity-level-report-template",
+      "summary": "For operators to use to submit activity level reports to their regulator.",
+      "source": "Dept for Energy Security & Net Zero",
+      "topic": "carbon",
+      "published": "2026-12-22T17:15:00+00:00"
+    },
+    {
+      "title": "Participating in the UK Emissions Trading Scheme (UK ETS)",
+      "link": "https://www.gov.uk/government/publications/participating-in-the-uk-ets",
+      "summary": "This page provides an overview of the UK Emissions Trading Scheme (UK ETS), who it applies to, and the first steps for participants looking to engage with the scheme.",
+      "source": "Dept for Energy Security & Net Zero",
+      "topic": "carbon",
+      "published": "2026-12-22T17:15:00+00:00"
+    },
+    {
+      "title": "150 UK organisations trace their power back to one Welsh solar farm",
+      "link": "https://www.energylivenews.com/2026/12/22/150-uk-organisations-trace-their-power-back-to-one-welsh-solar-farm/",
+      "summary": "The organisations are able to name the exact field their energy comes from\nThe post 150 UK organisations trace their power back to one Welsh solar farm appeared first on Energy Live News.\n",
+      "source": "Energy Live News",
+      "topic": "renewables",
+      "published": "2026-12-22T17:00:00.000Z"
+    },
+    {
+      "title": "Canada grants UK explorer five-year licence to hunt for hydrogen",
+      "link": "https://www.energylivenews.com/2026/12/22/canada-grants-uk-explorer-five-year-licence-to-hunt-for-hydrogen/",
+      "summary": "Snowfox Discovery will explore more than 300,000 hectares of land in a bid to uncover natural hydrogen reserves\nThe post Canada grants UK explorer five-year licence to hunt for hydrogen appeared first on Energy Live News",
+      "source": "Energy Live News",
+      "topic": "renewables",
+      "published": "2026-12-22T16:00:00.000Z"
+    },
+    {
+      "title": "UK nuclear safeguards support programme: reports on activities and progress",
+      "link": "https://www.gov.uk/government/collections/uk-safeguards-support-programme-report-on-activities-and-progress",
+      "summary": "Activities and progress in the UK contribution to the maintenance of the international nuclear safeguards regime.",
+      "source": "Dept for Energy Security & Net Zero",
+      "topic": "renewables",
+      "published": "2026-12-22T15:12:19+00:00"
+    },
+    {
+      "title": "UK nuclear safeguards support programme: report on activities and progress 2024 to 2026",
+      "link": "https://www.gov.uk/government/publications/uk-nuclear-safeguards-support-programme-report-on-activities-and-progress-2024-to-2026",
+      "summary": "Activities and progress in the UK contribution to the maintenance of the international nuclear safeguards regime.",
+      "source": "Dept for Energy Security & Net Zero",
+      "topic": "renewables",
+      "published": "2026-12-22T15:12:13+00:00"
+    },
     {
       "title": "National Grid provides power cut support for people with lung conditions",
       "link": "https://www.energylivenews.com/2026/12/22/national-grid-provides-power-cut-support-for-people-with-lung-conditions/",
@@ -16,22 +80,6 @@
       "source": "Energy Live News",
       "topic": "renewables",
       "published": "2026-12-22T11:00:00.000Z"
-    },
-    {
-      "title": "Green Gas Support Scheme: budget management",
-      "link": "https://www.gov.uk/government/publications/green-gas-support-scheme-budget-management",
-      "summary": "Details of the budget management mechanisms of the Green Gas Support Scheme.",
-      "source": "Dept for Energy Security & Net Zero",
-      "topic": "gas",
-      "published": "2026-12-22T10:00:00+00:00"
-    },
-    {
-      "title": "Green Gas Levy (GGL): rates and exemptions",
-      "link": "https://www.gov.uk/government/publications/green-gas-levy-ggl-rates-and-exemptions",
-      "summary": "The Green Gas Levy (GGL) applies to licensed fossil fuel gas suppliers in Great Britain from 30 November 2021, and funds the Green Gas Support Scheme (GGSS).",
-      "source": "Dept for Energy Security & Net Zero",
-      "topic": "gas",
-      "published": "2026-12-22T10:00:00+00:00"
     },
     {
       "title": "US battery storage boom smashes quarterly record",
@@ -56,22 +104,6 @@
       "source": "Energy Live News",
       "topic": "power",
       "published": "2026-12-22T08:00:00.000Z"
-    },
-    {
-      "title": "Record renewable energy generation in Scotland",
-      "link": "https://www.energylivenews.com/2026/12/21/record-renewable-energy-generation-in-scotland/",
-      "summary": "The country exported 20.8TWh of net electricity in 2025 as generation continued to exceed domestic demand\nThe post Record renewable energy generation in Scotland appeared first on Energy Live News.\n",
-      "source": "Energy Live News",
-      "topic": "renewables",
-      "published": "2026-12-21T16:00:00.000Z"
-    },
-    {
-      "title": "Has the UK 2030 95% target been quietly binned?",
-      "link": "https://www.energylivenews.com/2026/12/21/has-the-uk-2030-95-target-been-quietly-binned/",
-      "summary": "The Government's ambition for clean sources to generate 95% of Great Britain's electricity by 2030 was absent from its 10-year plan and Autumn Budget\nThe post Has the UK 2030 95% target been quietly binned? appeared firs",
-      "source": "Energy Live News",
-      "topic": "power",
-      "published": "2026-12-21T13:00:00.000Z"
     },
     {
       "title": "RenewableUK warns grid connection delays mean billpayers miss out on cheaper power",
@@ -288,38 +320,6 @@
       "source": "NESO",
       "topic": "power",
       "published": "2026-04-30T12:00:00.000Z"
-    },
-    {
-      "title": "NESO publishes Summer Outlook",
-      "link": "https://www.neso.energy/news/neso-publishes-summer-outlook",
-      "summary": "NESO has published its annual Summer Outlook today, setting out how Great Britain’s electricity system is expected to operate over the warmer months this year.",
-      "source": "NESO",
-      "topic": "power",
-      "published": "2026-04-14T12:00:00.000Z"
-    },
-    {
-      "title": "Strategic Energy Planning changes: a first for Great Britain",
-      "link": "https://www.neso.energy/news/strategic-energy-planning-changes-first-great-britain",
-      "summary": "Great Britain’s energy system is going through its biggest transformation in a century. The UK Government wants clean power for GB by 2030, and net zero carbon emissions by 2050.",
-      "source": "NESO",
-      "topic": "carbon",
-      "published": "2026-02-13T12:00:00.000Z"
-    },
-    {
-      "title": "Britain's Energy Explained: 2025 Review",
-      "link": "https://www.neso.energy/news/britains-energy-explained-2025-review",
-      "summary": "In 2025, Great Britain achieved some major milestones on our journey to ensuring a secure, affordable and clean energy system. Take a look back at where our electricity came from in 2025 and some of the notable events th",
-      "source": "NESO",
-      "topic": "power",
-      "published": "2026-01-14T12:00:00.000Z"
-    },
-    {
-      "title": "NESO’s 2026 priorities: a more secure, affordable, sustainable energy future",
-      "link": "https://www.neso.energy/news/nesos-2026-priorities-more-secure-affordable-sustainable-energy-future",
-      "summary": "2026 will bring new challenges – but our focus at NESO is unchanged. Building an energy system in Great Britain (GB) that works for people, society and our economy.",
-      "source": "NESO",
-      "topic": "policy",
-      "published": "2026-01-05T12:00:00.000Z"
     }
   ]
 }

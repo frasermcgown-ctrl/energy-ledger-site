@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-23T06:35:20.908Z",
+  "updated": "2026-12-23T12:35:21.922Z",
   "items": [
+    {
+      "title": "Scientists have built a Christmas tree from 39 atoms – and it lights up",
+      "link": "https://www.energylivenews.com/2026/12/23/scientists-have-built-a-christmas-tree-from-39-atoms-and-it-lights-up/",
+      "summary": "European researchers have built a one-nanometre Christmas tree from 39 carbon atoms that glows in different colours\nThe post Scientists have built a Christmas tree from 39 atoms – and it lights up appeared first on Energ",
+      "source": "Energy Live News",
+      "topic": "policy",
+      "published": "2026-12-23T11:00:00.000Z"
+    },
     {
       "title": "UK ETS allocation table for operators of installations",
       "link": "https://www.gov.uk/government/publications/uk-ets-allocation-table-for-operators-of-installations",
@@ -72,38 +80,6 @@
       "source": "Energy Live News",
       "topic": "power",
       "published": "2026-12-22T12:00:00.000Z"
-    },
-    {
-      "title": "Rooftop solar surge pushes Pakistan’s grid power demand to four-year low",
-      "link": "https://www.energylivenews.com/2026/12/22/rooftop-solar-surge-pushes-pakistans-grid-power-demand-to-four-year-low/",
-      "summary": "A surge in household and business solar installations has pushed Pakistan's grid electricity demand below 2021 levels\nThe post Rooftop solar surge pushes Pakistan’s grid power demand to four-year low appeared first on En",
-      "source": "Energy Live News",
-      "topic": "renewables",
-      "published": "2026-12-22T11:00:00.000Z"
-    },
-    {
-      "title": "US battery storage boom smashes quarterly record",
-      "link": "https://www.energylivenews.com/2026/12/22/us-battery-storage-boom-smashes-quarterly-record/",
-      "summary": "Installations hit a record high in the third quarter, prompting an 18% upgrade to the 2026 forecast\nThe post US battery storage boom smashes quarterly record appeared first on Energy Live News.\n",
-      "source": "Energy Live News",
-      "topic": "gas",
-      "published": "2026-12-22T10:00:00.000Z"
-    },
-    {
-      "title": "Rolls Royce nuclear submarine reactor production gets £600 million boost",
-      "link": "https://www.energylivenews.com/2026/12/22/rolls-royce-nuclear-submarine-reactor-production-gets-600-million-boost/",
-      "summary": "The investment is expected to create more than 1,000 skilled roles at the site in Derby\nThe post Rolls Royce nuclear submarine reactor production gets £600 million boost appeared first on Energy Live News.\n",
-      "source": "Energy Live News",
-      "topic": "renewables",
-      "published": "2026-12-22T09:00:00.000Z"
-    },
-    {
-      "title": "Ofgem to investigate electricity generation market",
-      "link": "https://www.energylivenews.com/2026/12/22/ofgem-to-investigate-electricity-generation-market/",
-      "summary": "The study comes amid growing scrutiny of electricity prices and generator profits\nThe post Ofgem to investigate electricity generation market appeared first on Energy Live News.\n",
-      "source": "Energy Live News",
-      "topic": "power",
-      "published": "2026-12-22T08:00:00.000Z"
     },
     {
       "title": "RenewableUK warns grid connection delays mean billpayers miss out on cheaper power",
@@ -320,6 +296,30 @@
       "source": "NESO",
       "topic": "power",
       "published": "2026-04-30T12:00:00.000Z"
+    },
+    {
+      "title": "NESO publishes Summer Outlook",
+      "link": "https://www.neso.energy/news/neso-publishes-summer-outlook",
+      "summary": "NESO has published its annual Summer Outlook today, setting out how Great Britain’s electricity system is expected to operate over the warmer months this year.",
+      "source": "NESO",
+      "topic": "power",
+      "published": "2026-04-14T12:00:00.000Z"
+    },
+    {
+      "title": "Strategic Energy Planning changes: a first for Great Britain",
+      "link": "https://www.neso.energy/news/strategic-energy-planning-changes-first-great-britain",
+      "summary": "Great Britain’s energy system is going through its biggest transformation in a century. The UK Government wants clean power for GB by 2030, and net zero carbon emissions by 2050.",
+      "source": "NESO",
+      "topic": "carbon",
+      "published": "2026-02-13T12:00:00.000Z"
+    },
+    {
+      "title": "Britain's Energy Explained: 2025 Review",
+      "link": "https://www.neso.energy/news/britains-energy-explained-2025-review",
+      "summary": "In 2025, Great Britain achieved some major milestones on our journey to ensuring a secure, affordable and clean energy system. Take a look back at where our electricity came from in 2025 and some of the notable events th",
+      "source": "NESO",
+      "topic": "power",
+      "published": "2026-01-14T12:00:00.000Z"
     }
   ]
 }

@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-23T12:35:21.922Z",
+  "updated": "2026-12-23T18:35:23.534Z",
   "items": [
+    {
+      "title": "Nuclear site unveils £3 million training centre transformation",
+      "link": "https://www.energylivenews.com/2026/12/23/nuclear-site-unveils-3-million-training-centre-transformation/",
+      "summary": "The “first of its kind” installation in the UK aims to provide high-quality hands on learning \nThe post Nuclear site unveils £3 million training centre transformation appeared first on Energy Live News.\n",
+      "source": "Energy Live News",
+      "topic": "renewables",
+      "published": "2026-12-23T14:00:00.000Z"
+    },
+    {
+      "title": "£19m revamp breathes new life into Glasgow’s 120-year-old gasworks",
+      "link": "https://www.energylivenews.com/2026/12/23/19m-revamp-breathes-new-life-into-glasgows-120-year-old-gasworks/",
+      "summary": "The investment will upgrade infrastructure serving around 157,000 customers while preserving two historic gasholders\nThe post £19m revamp breathes new life into Glasgow’s 120-year-old gasworks appeared first on Energy Li",
+      "source": "Energy Live News",
+      "topic": "gas",
+      "published": "2026-12-23T13:00:00.000Z"
+    },
     {
       "title": "Scientists have built a Christmas tree from 39 atoms – and it lights up",
       "link": "https://www.energylivenews.com/2026/12/23/scientists-have-built-a-christmas-tree-from-39-atoms-and-it-lights-up/",
@@ -42,22 +58,6 @@
       "published": "2026-12-22T17:15:00+00:00"
     },
     {
-      "title": "150 UK organisations trace their power back to one Welsh solar farm",
-      "link": "https://www.energylivenews.com/2026/12/22/150-uk-organisations-trace-their-power-back-to-one-welsh-solar-farm/",
-      "summary": "The organisations are able to name the exact field their energy comes from\nThe post 150 UK organisations trace their power back to one Welsh solar farm appeared first on Energy Live News.\n",
-      "source": "Energy Live News",
-      "topic": "renewables",
-      "published": "2026-12-22T17:00:00.000Z"
-    },
-    {
-      "title": "Canada grants UK explorer five-year licence to hunt for hydrogen",
-      "link": "https://www.energylivenews.com/2026/12/22/canada-grants-uk-explorer-five-year-licence-to-hunt-for-hydrogen/",
-      "summary": "Snowfox Discovery will explore more than 300,000 hectares of land in a bid to uncover natural hydrogen reserves\nThe post Canada grants UK explorer five-year licence to hunt for hydrogen appeared first on Energy Live News",
-      "source": "Energy Live News",
-      "topic": "renewables",
-      "published": "2026-12-22T16:00:00.000Z"
-    },
-    {
       "title": "UK nuclear safeguards support programme: reports on activities and progress",
       "link": "https://www.gov.uk/government/collections/uk-safeguards-support-programme-report-on-activities-and-progress",
       "summary": "Activities and progress in the UK contribution to the maintenance of the international nuclear safeguards regime.",
@@ -72,14 +72,6 @@
       "source": "Dept for Energy Security & Net Zero",
       "topic": "renewables",
       "published": "2026-12-22T15:12:13+00:00"
-    },
-    {
-      "title": "National Grid provides power cut support for people with lung conditions",
-      "link": "https://www.energylivenews.com/2026/12/22/national-grid-provides-power-cut-support-for-people-with-lung-conditions/",
-      "summary": "In its partnership with Asthma + Lung UK will help people access vital support during power cuts\nThe post National Grid provides power cut support for people with lung conditions appeared first on Energy Live News.\n",
-      "source": "Energy Live News",
-      "topic": "power",
-      "published": "2026-12-22T12:00:00.000Z"
     },
     {
       "title": "RenewableUK warns grid connection delays mean billpayers miss out on cheaper power",
@@ -320,6 +312,14 @@
       "source": "NESO",
       "topic": "power",
       "published": "2026-01-14T12:00:00.000Z"
+    },
+    {
+      "title": "NESO’s 2026 priorities: a more secure, affordable, sustainable energy future",
+      "link": "https://www.neso.energy/news/nesos-2026-priorities-more-secure-affordable-sustainable-energy-future",
+      "summary": "2026 will bring new challenges – but our focus at NESO is unchanged. Building an energy system in Great Britain (GB) that works for people, society and our economy.",
+      "source": "NESO",
+      "topic": "policy",
+      "published": "2026-01-05T12:00:00.000Z"
     }
   ]
 }

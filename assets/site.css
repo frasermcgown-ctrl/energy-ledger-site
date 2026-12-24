@@ -410,6 +410,17 @@ footer.site{
   .status-headrow{ display:none; }
 }
 
+/* Newsletter sign-up box on the live data pages (Substack form in a frame) */
+.signup{ display:grid; grid-template-columns:1fr minmax(0, 440px); gap:32px; align-items:center; margin-top:16px; padding:28px; }
+.signup h2{ font-size:22px; }
+.signup p{ margin-top:10px; color:var(--ink-2); }
+.signup .signup-small{ font-size:14px; color:var(--ink-3); }
+.signup-small a{ color:var(--ink); }
+.signup-frame{ display:block; width:100%; height:320px; border:1px solid var(--line); border-radius:var(--radius); background:#fff; }
+@media (max-width: 800px){
+  .signup{ grid-template-columns:1fr; gap:20px; padding:20px; }
+}
+
 /* Plain-English explainers under the data (also gives search engines text to index) */
 .explainer{ margin-top:40px; }
 .explainer h2{ font-size:22px; margin-bottom:18px; }

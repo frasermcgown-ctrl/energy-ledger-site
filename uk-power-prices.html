@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://identity.netlify.com https://tracker.metricool.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com https://tracker.metricool.com; connect-src 'self' https://raw.githubusercontent.com https://api.carbonintensity.org.uk https://data.elexon.co.uk https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://identity.netlify.com https://tracker.metricool.com; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://identity.netlify.com https://tracker.metricool.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com https://tracker.metricool.com; connect-src 'self' https://raw.githubusercontent.com https://api.carbonintensity.org.uk https://data.elexon.co.uk https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://identity.netlify.com https://tracker.metricool.com; frame-src 'self' https://home.theenergyledger.co.uk https://substack.com https://*.substack.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>UK Power Price Today (£/MWh) — The Energy Ledger</title>
 <meta name="description" content="Today&#x27;s GB wholesale electricity price from Elexon&#x27;s market index, in £/MWh and p/kWh, with 7-day and 30-day change and a year of daily history.">
@@ -214,6 +214,16 @@
         </div>
         <div id="c-hist"><p class="loading">Loading price history…</p></div>
         <p class="stat-foot" id="range-note" style="margin-top:10px;"></p>
+      </div>
+
+      <!-- Substack's own sign-up form. It needs home.theenergyledger.co.uk in this page's frame-src policy. -->
+      <div class="card signup" id="newsletter-signup">
+        <div class="signup-text">
+          <h2>Know what is moving the power price</h2>
+          <p>Get the reasons behind UK power prices in your inbox: gas, wind, carbon and demand, in plain English.</p>
+          <p class="signup-small">Free, twice a week. Form not showing? <a href="https://home.theenergyledger.co.uk/subscribe" target="_blank" rel="noopener">Subscribe on Substack</a>.</p>
+        </div>
+        <iframe class="signup-frame" src="https://home.theenergyledger.co.uk/embed" title="Subscribe to The Energy Ledger by email" height="320" loading="lazy"></iframe>
       </div>
 
       <div class="explainer">

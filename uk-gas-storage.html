@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://identity.netlify.com https://tracker.metricool.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com https://tracker.metricool.com; connect-src 'self' https://raw.githubusercontent.com https://api.carbonintensity.org.uk https://data.elexon.co.uk https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://identity.netlify.com https://tracker.metricool.com; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://identity.netlify.com https://tracker.metricool.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com https://tracker.metricool.com; connect-src 'self' https://raw.githubusercontent.com https://api.carbonintensity.org.uk https://data.elexon.co.uk https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://identity.netlify.com https://tracker.metricool.com; frame-src 'self' https://home.theenergyledger.co.uk https://substack.com https://*.substack.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>UK Gas Storage Levels Today — The Energy Ledger</title>
 <meta name="description" content="How much gas the UK has in storage today, with a year of daily stock levels and live withdrawals and injections by site, from National Gas data.">
@@ -213,6 +213,16 @@
             </div>
           </div>
           <div id="c-levels"></div>
+        </div>
+
+        <!-- Substack's own sign-up form. It needs home.theenergyledger.co.uk in this page's frame-src policy. -->
+        <div class="card signup" id="newsletter-signup">
+          <div class="signup-text">
+            <h2>Know what storage means for prices</h2>
+            <p>Get the story behind UK and European gas storage in your inbox, and what it could mean for prices, in plain English.</p>
+            <p class="signup-small">Free, twice a week. Form not showing? <a href="https://home.theenergyledger.co.uk/subscribe" target="_blank" rel="noopener">Subscribe on Substack</a>.</p>
+          </div>
+          <iframe class="signup-frame" src="https://home.theenergyledger.co.uk/embed" title="Subscribe to The Energy Ledger by email" height="320" loading="lazy"></iframe>
         </div>
 
         <div class="card panel" id="lv-sites-panel" style="margin-top:16px;" hidden>

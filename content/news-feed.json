@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T00:35:21.516Z",
+  "updated": "2026-12-25T06:35:23.160Z",
   "items": [
     {
       "title": "Shipbuilding giant joins forces to bring mass-produced nuclear power to life",
@@ -24,14 +24,6 @@
       "source": "Energy Live News",
       "topic": "renewables",
       "published": "2026-12-23T14:00:00.000Z"
-    },
-    {
-      "title": "£19m revamp breathes new life into Glasgow’s 120-year-old gasworks",
-      "link": "https://www.energylivenews.com/2026/12/23/19m-revamp-breathes-new-life-into-glasgows-120-year-old-gasworks/",
-      "summary": "The investment will upgrade infrastructure serving around 157,000 customers while preserving two historic gasholders\nThe post £19m revamp breathes new life into Glasgow’s 120-year-old gasworks appeared first on Energy Li",
-      "source": "Energy Live News",
-      "topic": "gas",
-      "published": "2026-12-23T13:00:00.000Z"
     },
     {
       "title": "UK ETS allocation table for operators of installations",
@@ -320,6 +312,14 @@
       "source": "NESO",
       "topic": "power",
       "published": "2026-01-14T12:00:00.000Z"
+    },
+    {
+      "title": "NESO’s 2026 priorities: a more secure, affordable, sustainable energy future",
+      "link": "https://www.neso.energy/news/nesos-2026-priorities-more-secure-affordable-sustainable-energy-future",
+      "summary": "2026 will bring new challenges – but our focus at NESO is unchanged. Building an energy system in Great Britain (GB) that works for people, society and our economy.",
+      "source": "NESO",
+      "topic": "policy",
+      "published": "2026-01-05T12:00:00.000Z"
     }
   ]
 }

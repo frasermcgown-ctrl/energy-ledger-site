@@ -1,68 +1,64 @@
 {
-  "updated": "2026-12-25T16:53:11.208Z",
-  "gasDay": "2026-12-25",
-  "stockGWh": 12845,
+  "updated": "2026-12-26T16:53:10.473Z",
+  "gasDay": "2026-12-26",
+  "stockGWh": 13484,
   "sites": [
     {
       "site": "Stublach",
       "range": "medium",
-      "gasDay": "2026-12-25",
-      "gwh": 4456
+      "gasDay": "2026-12-26",
+      "gwh": 4656
     },
     {
       "site": "Hornsea",
       "range": "medium",
-      "gasDay": "2026-12-25",
-      "gwh": 2692
+      "gasDay": "2026-12-26",
+      "gwh": 2717
     },
     {
       "site": "Aldbrough",
       "range": "medium",
-      "gasDay": "2026-12-25",
-      "gwh": 2168
+      "gasDay": "2026-12-26",
+      "gwh": 2326
     },
     {
       "site": "Holford",
       "range": "medium",
-      "gasDay": "2026-12-25",
-      "gwh": 2113
-    },
-    {
-      "site": "Hatfield Moor",
-      "range": "medium",
-      "gasDay": "2026-12-25",
-      "gwh": 446
+      "gasDay": "2026-12-26",
+      "gwh": 2225
     },
     {
       "site": "Humbly Grove",
       "range": "medium",
-      "gasDay": "2026-12-25",
-      "gwh": 424
+      "gasDay": "2026-12-26",
+      "gwh": 477
     },
     {
       "site": "Hill Top",
       "range": "medium",
-      "gasDay": "2026-12-25",
-      "gwh": 380
+      "gasDay": "2026-12-26",
+      "gwh": 475
+    },
+    {
+      "site": "Hatfield Moor",
+      "range": "medium",
+      "gasDay": "2026-12-26",
+      "gwh": 442
     },
     {
       "site": "Holehouse Farm",
       "range": "medium",
-      "gasDay": "2026-12-25",
+      "gasDay": "2026-12-26",
       "gwh": 167
     },
     {
       "site": "Rough",
       "range": "long",
-      "gasDay": "2026-12-25",
+      "gasDay": "2026-12-26",
       "gwh": 0
     }
   ],
   "history": [
-    {
-      "d": "2025-11-20",
-      "gwh": 16573
-    },
     {
       "d": "2025-11-21",
       "gwh": 15938
@@ -1662,6 +1658,10 @@
     {
       "d": "2026-12-25",
       "gwh": 12845
+    },
+    {
+      "d": "2026-12-26",
+      "gwh": 13484
     }
   ],
   "source": "National Gas Transmission (storage stock levels, published on behalf of storage operators)",

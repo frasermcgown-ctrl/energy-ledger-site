@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T00:49:08.084Z",
+  "updated": "2026-12-28T00:49:08.779Z",
   "months": [
     {
       "month": "2025-12",
@@ -159,15 +159,15 @@
     },
     {
       "month": "2026-12",
-      "days": 15,
-      "total": 215861655,
+      "days": 22,
+      "total": 278131154,
       "categories": {
-        "Energy Imbalance": -16595738,
-        "Frequency Control": 2098939,
-        "Positive Reserve": 5892966,
-        "Constraints": 217694306,
-        "Negative Reserve": 992145,
-        "Other": 5779037
+        "Energy Imbalance": -16070545,
+        "Frequency Control": 2264407,
+        "Positive Reserve": 7300651,
+        "Constraints": 277905973,
+        "Negative Reserve": 1300850,
+        "Other": 5429818
       }
     }
   ],

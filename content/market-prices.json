@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T12:01:19.436Z",
+  "updated": "2026-12-28T00:01:20.502Z",
   "gas": {
     "label": "NBP system average price (SAP)",
     "pencePerTherm": 146.19,
@@ -10,8 +10,8 @@
   },
   "power": {
     "label": "GB power, market index (daily average)",
-    "poundsPerMwh": 47.29,
-    "settlementDate": "2026-12-26",
+    "poundsPerMwh": 37.57,
+    "settlementDate": "2026-12-27",
     "periods": 48,
     "source": "Elexon (APX market index)"
   },

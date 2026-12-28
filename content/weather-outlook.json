@@ -1,6 +1,175 @@
 {
   "weeks": [
     {
+      "week_commencing": "2026-12-28",
+      "issued": "2026-12-28",
+      "headline": "A windy start to the week should give Great Britain strong wind output on Monday and Tuesday, with Elexon forecasting about 22.5 GW and 20.9 GW at the daily peak. Gusts then ease through the second half of the week at the sites we could check, and by next weekend the signal turns lighter, although Met Office guidance points to more Atlantic lows from New Year.",
+      "summary": "Plenty of wind early on, a softer pattern later, and a low-confidence finish.",
+      "review": "",
+      "days": [
+        {
+          "day": "Mon 28",
+          "offshore": "Strong",
+          "offshore_note": "Barrow 19-23 mph, gust 36; Elexon peak c.22.5 GW",
+          "onshore": "Strong",
+          "onshore_note": "Coastal gales in the north",
+          "solar": "Moderate",
+          "solar_note": "Sunny intervals",
+          "temperature": "5-10°C",
+          "outlook": "Breezy south, gales north"
+        },
+        {
+          "day": "Tue 29",
+          "offshore": "Strong",
+          "offshore_note": "Barrow 11-23 mph, gust 36; Elexon peak c.20.9 GW",
+          "onshore": "Strong",
+          "onshore_note": "Windy, showers",
+          "solar": "Moderate",
+          "solar_note": "",
+          "temperature": "4-11°C",
+          "outlook": "Windy, heavy rain later in central areas"
+        },
+        {
+          "day": "Wed 30",
+          "offshore": "Moderate",
+          "offshore_note": "Barrow 15-22 mph; Bridlington 9-14 mph",
+          "onshore": "Strong",
+          "onshore_note": "Windy, snow showers in the north",
+          "solar": "Moderate",
+          "solar_note": "",
+          "temperature": "2-9°C",
+          "outlook": "Turning colder"
+        },
+        {
+          "day": "Thu 31",
+          "offshore": "Moderate",
+          "offshore_note": "Gusts: Barrow 30, Bridlington 22 mph",
+          "onshore": "Moderate",
+          "onshore_note": "Unsettled, wintry in the north",
+          "solar": "Moderate",
+          "solar_note": "",
+          "temperature": "1-7°C",
+          "outlook": "Cold and showery"
+        },
+        {
+          "day": "Fri 1",
+          "offshore": "Moderate",
+          "offshore_note": "Gusts: Barrow 23, Bridlington 26 mph",
+          "onshore": "Moderate",
+          "onshore_note": "",
+          "solar": "Low",
+          "solar_note": "Cloud, light rain",
+          "temperature": "3-8°C",
+          "outlook": "Unsettled, confidence falling"
+        },
+        {
+          "day": "Sat 2",
+          "offshore": "Moderate",
+          "offshore_note": "Gusts: Barrow 19, Bridlington 25 mph",
+          "onshore": "Low",
+          "onshore_note": "",
+          "solar": "Low",
+          "solar_note": "Cloudy",
+          "temperature": "2-8°C",
+          "outlook": "Easing, low confidence"
+        },
+        {
+          "day": "Sun 3",
+          "offshore": "Low",
+          "offshore_note": "Gusts: Barrow 17, Bridlington 20 mph",
+          "onshore": "Low",
+          "onshore_note": "",
+          "solar": "Moderate",
+          "solar_note": "",
+          "temperature": "1-6°C",
+          "outlook": "Calmer and colder, low confidence"
+        }
+      ],
+      "table_note": "Temperatures are the Cambridge and Bridlington minimum to maximum. Ratings are a guide: coastal 10 m winds understate hub-height wind. Thursday to Sunday wind ratings rest mainly on forecast gusts, as hourly wind speeds were unavailable, and confidence falls beyond about day 4 or 5.",
+      "buyers": [
+        {
+          "label": "High-wind periods",
+          "text": "Monday and Tuesday are the likeliest days for softer day-ahead prices and lower gas burn, with some risk of curtailment and Scottish transmission constraints if output is high while demand is subdued around the holiday."
+        },
+        {
+          "label": "Low-wind risk",
+          "text": "The weekend looks lighter at the sites checked. A cold, calm spell would tend to lift gas-fired generation and could firm evening-peak prices, though that depends on how far the Atlantic lows return."
+        },
+        {
+          "label": "Demand",
+          "text": "Temperatures fall to near freezing on Thursday and Sunday in the east, which would normally add to heating demand once the holiday lull ends."
+        },
+        {
+          "label": "For buyers",
+          "text": "Weather moves prompt prices more than the forward curve. These are tendencies, not forecasts of price."
+        }
+      ],
+      "areas": [
+        {
+          "title": "Offshore wind (North Sea and Irish Sea)",
+          "text": "The Irish Sea looks the strongest area early in the week: Barrow-in-Furness (a proxy for Walney and West of Duddon Sands) shows winds of 19-23 mph with gusts of 36 mph on Monday and Tuesday. The latest shipping forecast we could read (issued Sunday) had westerly force 5 to 7 for Forth, Tyne, Dogger and Humber, with gale 8 expected at times in Dogger and Humber, and force 6 to gale 8 in Cromarty. Bridlington (Hornsea and Dogger Bank) is lighter at 11-14 mph on Monday and 9-14 mph on Wednesday, with gusts of 22-26 mph."
+        },
+        {
+          "title": "Scotland onshore wind and hydro",
+          "text": "The Met Office describes the north as much windier on Monday, with coastal gales and heavier showers turning to snow over the Highlands. Windy, showery weather continues through Wednesday, with snow on higher ground. Snow would lock up some precipitation rather than feed it straight into hydro catchments. Scottish pages for Wick and Dunbar were out of date, so this note relies on the national forecast."
+        },
+        {
+          "title": "Wales and northern England",
+          "text": "The Mid Wales page was out of date. Barrow's strong early-week winds suggest good conditions for northern England onshore, easing from Thursday as gusts fall from 30 mph to 17 mph by Sunday."
+        },
+        {
+          "title": "Solar (south and east England)",
+          "text": "Cambridge shows sunny intervals on most days with light rain on Friday and cloud on Saturday. December output is modest in any case, and solar is unlikely to move prices this week."
+        }
+      ],
+      "watch": [
+        {
+          "when": "28-29 Dec",
+          "text": "Actual wind output against Elexon's c.22.5 GW and c.20.9 GW peaks."
+        },
+        {
+          "when": "Wed 30 Dec",
+          "text": "Colder air and snow showers in the north, and any Met Office warnings (none were showing on the page we read, which carried a note that it might be out of date)."
+        },
+        {
+          "when": "1-3 Jan",
+          "text": "Whether wind falls away as the site gusts suggest, or the Atlantic lows in the Met Office extended outlook arrive sooner."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Met Office forecast, Bridlington",
+          "url": "https://weather.metoffice.gov.uk/forecast/gcxgetbkx"
+        },
+        {
+          "label": "Met Office forecast, Barrow-in-Furness",
+          "url": "https://weather.metoffice.gov.uk/forecast/gcteyf1nd"
+        },
+        {
+          "label": "Met Office forecast, Cambridge",
+          "url": "https://weather.metoffice.gov.uk/forecast/u1214b469"
+        },
+        {
+          "label": "Met Office UK forecast and 10-day outlook",
+          "url": "https://weather.metoffice.gov.uk/forecast/uk"
+        },
+        {
+          "label": "Met Office shipping forecast (issued 27 Dec)",
+          "url": "https://weather.metoffice.gov.uk/specialist-forecasts/coast-and-sea/shipping-forecast"
+        },
+        {
+          "label": "Met Office UK warnings",
+          "url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings"
+        },
+        {
+          "label": "Elexon peak wind generation forecast",
+          "url": "https://data.elexon.co.uk/bmrs/api/v1/forecast/generation/wind/peak?format=json"
+        }
+      ],
+      "caveats": "Not used: Met Office pages for Wick, Wick Airport, Dunbar, Lowestoft and Llandrindod Wells were stale (older dates), and the Elexon WINDFOR dataset returned old data. The long-range forecast page was not fetched. The market commentary search returned nothing usable.",
+      "substack_url": ""
+    },
+    {
       "week_commencing": "2026-12-21",
       "issued": "2026-12-21",
       "headline": "Wind picks up sharply midweek. Elexon's forecast has transmission-connected wind at 8.6 GW on Tuesday evening and above 20 GW on Wednesday, ahead of an exceptionally mild and often windy Christmas. Day-ahead prices are likely to soften from Wednesday, helped by low holiday demand.",

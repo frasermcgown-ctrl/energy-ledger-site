@@ -1,68 +1,64 @@
 {
-  "updated": "2026-12-29T16:53:10.635Z",
-  "gasDay": "2026-12-29",
-  "stockGWh": 14429,
+  "updated": "2026-12-30T16:53:11.907Z",
+  "gasDay": "2026-12-30",
+  "stockGWh": 14770,
   "sites": [
     {
       "site": "Stublach",
       "range": "medium",
-      "gasDay": "2026-12-29",
-      "gwh": 4906
+      "gasDay": "2026-12-30",
+      "gwh": 4963
     },
     {
       "site": "Hornsea",
       "range": "medium",
-      "gasDay": "2026-12-29",
-      "gwh": 2798
-    },
-    {
-      "site": "Holford",
-      "range": "medium",
-      "gasDay": "2026-12-29",
-      "gwh": 2453
+      "gasDay": "2026-12-30",
+      "gwh": 2825
     },
     {
       "site": "Aldbrough",
       "range": "medium",
-      "gasDay": "2026-12-29",
-      "gwh": 2408
+      "gasDay": "2026-12-30",
+      "gwh": 2495
+    },
+    {
+      "site": "Holford",
+      "range": "medium",
+      "gasDay": "2026-12-30",
+      "gwh": 2484
     },
     {
       "site": "Humbly Grove",
       "range": "medium",
-      "gasDay": "2026-12-29",
-      "gwh": 709
+      "gasDay": "2026-12-30",
+      "gwh": 786
     },
     {
       "site": "Hill Top",
       "range": "medium",
-      "gasDay": "2026-12-29",
-      "gwh": 546
+      "gasDay": "2026-12-30",
+      "gwh": 608
     },
     {
       "site": "Hatfield Moor",
       "range": "medium",
-      "gasDay": "2026-12-29",
+      "gasDay": "2026-12-30",
       "gwh": 442
     },
     {
       "site": "Holehouse Farm",
       "range": "medium",
-      "gasDay": "2026-12-29",
+      "gasDay": "2026-12-30",
       "gwh": 167
     },
     {
       "site": "Rough",
       "range": "long",
-      "gasDay": "2026-12-29",
+      "gasDay": "2026-12-30",
       "gwh": 0
     }
   ],
   "history": [
-    {
-      "d": "2025-11-24",
-      "gwh": 15378
-    },
     {
       "d": "2025-11-25",
       "gwh": 15025
@@ -1662,6 +1658,10 @@
     {
       "d": "2026-12-29",
       "gwh": 14429
+    },
+    {
+      "d": "2026-12-30",
+      "gwh": 14770
     }
   ],
   "source": "National Gas Transmission (storage stock levels, published on behalf of storage operators)",

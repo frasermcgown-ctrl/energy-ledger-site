@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-31T12:35:22.122Z",
+  "updated": "2026-12-31T18:35:24.287Z",
   "items": [
+    {
+      "title": "Africa gets £231m electrification boost",
+      "link": "https://www.energylivenews.com/2026/12/31/africa-gets-231m-electrification-boost/",
+      "summary": "The money will be used to grow the pipeline of distribution and transmissions projects \nThe post Africa gets £231m electrification boost appeared first on Energy Live News.\n",
+      "source": "Energy Live News",
+      "topic": "gas",
+      "published": "2026-12-31T16:00:00.000Z"
+    },
+    {
+      "title": "Data centres and electric transport drive demand beyond expectations",
+      "link": "https://www.energylivenews.com/2026/12/31/data-centres-and-electric-transport-drive-demand-beyond-expectations/",
+      "summary": "Data centres, electrified heat and transport are driving electricity demand faster than expected, according to a new report\nThe post Data centres and electric transport drive demand beyond expectations appeared first on ",
+      "source": "Energy Live News",
+      "topic": "power",
+      "published": "2026-12-31T14:00:00.000Z"
+    },
     {
       "title": "What potential do Britain’s heat pumps actually have?",
       "link": "https://www.energylivenews.com/2026/12/31/what-potential-do-britains-heat-pumps-actually-have/",
@@ -16,14 +32,6 @@
       "source": "Energy Live News",
       "topic": "power",
       "published": "2026-12-30T10:00:00.000Z"
-    },
-    {
-      "title": "Ireland’s electricity is being eaten by datacentres",
-      "link": "https://www.energylivenews.com/2026/12/29/irelands-electricity-is-being-eaten-by-datacentres/",
-      "summary": "Half of Dublin's electricity is used by the facilities \nThe post Ireland’s electricity is being eaten by datacentres appeared first on Energy Live News.\n",
-      "source": "Energy Live News",
-      "topic": "power",
-      "published": "2026-12-29T14:00:00.000Z"
     },
     {
       "title": "Scotland's 1.1-GW Inch Cape offshore wind farm delivers first power",
@@ -312,14 +320,6 @@
       "source": "NESO",
       "topic": "power",
       "published": "2026-01-14T12:00:00.000Z"
-    },
-    {
-      "title": "NESO’s 2026 priorities: a more secure, affordable, sustainable energy future",
-      "link": "https://www.neso.energy/news/nesos-2026-priorities-more-secure-affordable-sustainable-energy-future",
-      "summary": "2026 will bring new challenges – but our focus at NESO is unchanged. Building an energy system in Great Britain (GB) that works for people, society and our economy.",
-      "source": "NESO",
-      "topic": "policy",
-      "published": "2026-01-05T12:00:00.000Z"
     }
   ]
 }

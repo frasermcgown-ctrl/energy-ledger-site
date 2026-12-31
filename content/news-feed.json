@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-31T06:35:24.891Z",
+  "updated": "2026-12-31T12:35:22.122Z",
   "items": [
+    {
+      "title": "What potential do Britain’s heat pumps actually have?",
+      "link": "https://www.energylivenews.com/2026/12/31/what-potential-do-britains-heat-pumps-actually-have/",
+      "summary": "Running heat pumps steadily rather than in short bursts could cut the cost of decarbonising heating\nThe post What potential do Britain’s heat pumps actually have? appeared first on Energy Live News.\n",
+      "source": "Energy Live News",
+      "topic": "policy",
+      "published": "2026-12-31T10:00:00.000Z"
+    },
     {
       "title": "Britain’s grid could handle heat pumps in 30% of homes – if we stop treating them like boilers",
       "link": "https://www.energylivenews.com/2026/12/30/britains-grid-could-handle-heat-pumps-in-30-of-homes-if-we-stop-treating-them-like-boilers/",
@@ -16,22 +24,6 @@
       "source": "Energy Live News",
       "topic": "power",
       "published": "2026-12-29T14:00:00.000Z"
-    },
-    {
-      "title": "Giant cranes save £850,000 on data centre construction site",
-      "link": "https://www.energylivenews.com/2026/12/29/giant-cranes-save-850000-on-data-centre-construction-site/",
-      "summary": "Tower cranes cut diesel use per crane by about 85% using battery storage system\nThe post Giant cranes save £850,000 on data centre construction site appeared first on Energy Live News.\n",
-      "source": "Energy Live News",
-      "topic": "gas",
-      "published": "2026-12-29T12:00:00.000Z"
-    },
-    {
-      "title": "Snow and leaves covering your solar panels? Stop – let it fall off by itself",
-      "link": "https://www.energylivenews.com/2026/12/29/snow-and-leaves-covering-your-solar-panels-stop-let-it-fall-off-by-itself/",
-      "summary": "The rooftop technology can still generate electricity in the winter even when the sky is overcast\nThe post Snow and leaves covering your solar panels? Stop – let it fall off by itself appeared first on Energy Live News.\n",
-      "source": "Energy Live News",
-      "topic": "renewables",
-      "published": "2026-12-29T08:00:00.000Z"
     },
     {
       "title": "Scotland's 1.1-GW Inch Cape offshore wind farm delivers first power",
@@ -320,6 +312,14 @@
       "source": "NESO",
       "topic": "power",
       "published": "2026-01-14T12:00:00.000Z"
+    },
+    {
+      "title": "NESO’s 2026 priorities: a more secure, affordable, sustainable energy future",
+      "link": "https://www.neso.energy/news/nesos-2026-priorities-more-secure-affordable-sustainable-energy-future",
+      "summary": "2026 will bring new challenges – but our focus at NESO is unchanged. Building an energy system in Great Britain (GB) that works for people, society and our economy.",
+      "source": "NESO",
+      "topic": "policy",
+      "published": "2026-01-05T12:00:00.000Z"
     }
   ]
 }

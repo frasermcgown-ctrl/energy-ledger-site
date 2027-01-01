@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T06:35:22.159Z",
+  "updated": "2027-01-01T12:35:23.205Z",
   "items": [
     {
       "title": "Africa gets £231m electrification boost",
@@ -72,14 +72,6 @@
       "source": "Dept for Energy Security & Net Zero",
       "topic": "carbon",
       "published": "2026-12-22T17:15:00+00:00"
-    },
-    {
-      "title": "UK nuclear safeguards support programme: reports on activities and progress",
-      "link": "https://www.gov.uk/government/collections/uk-safeguards-support-programme-report-on-activities-and-progress",
-      "summary": "Activities and progress in the UK contribution to the maintenance of the international nuclear safeguards regime.",
-      "source": "Dept for Energy Security & Net Zero",
-      "topic": "renewables",
-      "published": "2026-12-22T15:12:19+00:00"
     },
     {
       "title": "RenewableUK warns grid connection delays mean billpayers miss out on cheaper power",
@@ -320,6 +312,14 @@
       "source": "NESO",
       "topic": "power",
       "published": "2026-01-14T12:00:00.000Z"
+    },
+    {
+      "title": "NESO’s 2026 priorities: a more secure, affordable, sustainable energy future",
+      "link": "https://www.neso.energy/news/nesos-2026-priorities-more-secure-affordable-sustainable-energy-future",
+      "summary": "2026 will bring new challenges – but our focus at NESO is unchanged. Building an energy system in Great Britain (GB) that works for people, society and our economy.",
+      "source": "NESO",
+      "topic": "policy",
+      "published": "2026-01-05T12:00:00.000Z"
     }
   ]
 }
